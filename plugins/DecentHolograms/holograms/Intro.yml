@@ -1,0 +1,18 @@
+location: thebridge_world:192.526:118.000:-31.394
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&4&lThe Bridge'
+    height: 0.3
+  - content: Welcome to our bridges battle server!
+    height: 0.3
+  - content: Get ready for &cfierce&r battles!
+    height: 0.3
+  - content: Let the battles &abegin!&r
+    height: 0.3
+  actions: {}

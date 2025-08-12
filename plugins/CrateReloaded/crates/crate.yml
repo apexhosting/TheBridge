@@ -31,7 +31,7 @@ TagsCrate:
     effect:
         1:
           class: Original
-          category: REWARD
+          category: PUSHBACK
         2:
           class: Sound
           category: ANIMATION
@@ -40,9 +40,6 @@ TagsCrate:
           class: Sound
           sound: ENTITY_BAT_TAKEOFF
           CATEGORY: END
-        4:
-          class: Explode
-          CATEGORY: PUSHBACK
     reward:
         minimum-rewards: 1
         maximum-rewards: 1
@@ -98,7 +95,7 @@ ParticlesCrate:
     effect:
         1:
           class: Original
-          category: REWARD
+          category: PUSHBACK
         2:
           class: Sound
           category: ANIMATION
@@ -107,9 +104,6 @@ ParticlesCrate:
           class: Sound
           sound: ENTITY_BAT_TAKEOFF
           CATEGORY: END
-        4:
-          class: Explode
-          CATEGORY: PUSHBACK
     reward:
         minimum-rewards: 1
         maximum-rewards: 1
@@ -165,7 +159,7 @@ HatsCrate:
     effect:
         1:
           class: Original
-          category: REWARD
+          category: PUSHBACK
         2:
           class: Sound
           category: ANIMATION
@@ -174,9 +168,6 @@ HatsCrate:
           class: Sound
           sound: ENTITY_BAT_TAKEOFF
           CATEGORY: END
-        4:
-          class: Explode
-          CATEGORY: PUSHBACK
     reward:
         minimum-rewards: 1
         maximum-rewards: 1
@@ -232,7 +223,7 @@ BannersCrate:
     effect:
         1:
           class: Original
-          category: REWARD
+          category: PUSHBACK
         2:
           class: Sound
           category: ANIMATION
@@ -241,9 +232,6 @@ BannersCrate:
           class: Sound
           sound: ENTITY_BAT_TAKEOFF
           CATEGORY: END
-        4:
-          class: Explode
-          CATEGORY: PUSHBACK
     reward:
         minimum-rewards: 1
         maximum-rewards: 1
@@ -290,7 +278,7 @@ RewardsCrate:
     effect:
         1:
           class: Original
-          category: PERSISTENT
+          category: PUSHBACK
         2:
           class: Sound
           category: ANIMATION
@@ -299,9 +287,6 @@ RewardsCrate:
           class: Sound
           sound: ENTITY_BAT_TAKEOFF
           CATEGORY: END
-        4:
-          class: Explode
-          CATEGORY: PUSHBACK
     reward:
         minimum-rewards: 1
         maximum-rewards: 1

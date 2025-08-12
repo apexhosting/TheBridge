@@ -1,0 +1,28 @@
+title: 'Kits Shop'
+size: 18
+
+open-actions:
+  1:
+    type: sound
+    sound: item.book.page_turn
+
+layout:
+  - '0D00B00C0'
+  - '003040000'
+
+buttons:
+  3:
+    display-item:
+      material: ARROW
+      name: '&cCrates Shop'
+    actions:
+      1:
+        type: shop_menu
+        shop: crates
+  4:
+    display-item:
+      material: REDSTONE
+      name: '&cClose'
+    actions:
+      1:
+        type: close

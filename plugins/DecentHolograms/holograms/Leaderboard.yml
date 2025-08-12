@@ -1,0 +1,26 @@
+location: thebridge_world:194.935:119.000:-23.404
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&c&lYOUR STATS'
+    height: 0.3
+  - content: '#ICON: PLAYER_HEAD ({player})'
+    height: 0.6
+  - content: 'Total kills: &e%thebridge_user_statistic_kills%'
+    height: 0.3
+  - content: 'Total deaths: &c%thebridge_user_statistic_deaths%'
+    height: 0.3
+  - content: 'Total played games: &b%thebridge_user_statistic_games_played%'
+    height: 0.3
+  - content: 'Total wins: &a%thebridge_user_statistic_wins%'
+    height: 0.3
+  - content: 'Total goals: &6%thebridge_user_statistic_scored_points%'
+    height: 0.3
+  - content: 'Current XP level: &c%thebridge_user_statistic_exp%'
+    height: 0.3
+  actions: {}

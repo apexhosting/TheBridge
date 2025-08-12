@@ -1,0 +1,18 @@
+location: thebridge_world:187.500:120.100:-37.500
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&0&l8v8'
+    height: 0.3
+  - content: '&a%thebridge_arena_Hall_state_pretty%'
+    height: 0.3
+  - content: '%thebridge_arena_Hall_players%/16'
+    height: 0.3
+  - content: '&b&lHALL'
+    height: 0.3
+  actions: {}

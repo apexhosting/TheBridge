@@ -1,0 +1,7 @@
+useTimes:
+  crates:
+    A:
+      buyUseTimes: 8
+  kits:
+    C:
+      buyUseTimes: 1

@@ -1,2 +1,33 @@
 locales:
-  valid-version: 1.0.8
+  valid-version: 2.1.3
+  register:
+    'cs_CZ':
+      name: "Czech"
+      original_name: "Český"
+    'en_GB':
+      name: "English"
+      original_name: "English"
+    'fr_FR':
+      name: "French"
+      original_name: "Français"
+    'de_DE':
+      name: "German"
+      original_name: "Deutsch"
+    'pt_BR':
+      name: "Portuguese (BR)"
+      original_name: "Português Brasileiro"
+    'pl_PL':
+      name: "Polish"
+      original_name: "język polski"
+    'ru_RU':
+      name: "Russian"
+      original_name: "Pусский"
+    'es_ES':
+      name: "Spanish"
+      original_name: "Español"
+    'tr_TR':
+      name: "Turkish"
+      original_name: "Türk"
+    'vn_VN':
+      name: "Vietnamese"
+      original_name: "Việt"

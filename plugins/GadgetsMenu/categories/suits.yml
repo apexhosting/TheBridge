@@ -2,6 +2,7 @@ Suits:
   Frog:
     Name: '&6Frog Suit'
     Material: head:cc3c601e4ba3064bec98a51552473aa7a5646e60fddc18d187c09b4a351d2
+    GUI-Name: Frog Suit
     Enabled: true
     Enabled-Ability: true
     Lore:
@@ -44,6 +45,7 @@ Suits:
   Ninja:
     Name: '&6Ninja Suit'
     Material: head:e96616bb48ac61a153a9f5c35979f3523c24c366c621d6bacaed10f822b68b
+    GUI-Name: Ninja Suit
     Enabled: true
     Cooldown: 0
     Enabled-Ability: true
@@ -87,6 +89,7 @@ Suits:
   Speedster:
     Name: '&6Speedster Suit'
     Material: head:5138ccdee2eb7cf60d5489d388f210629b2e787bb530e65bd1a73126d01067
+    GUI-Name: Speedster Suit
     Enabled: true
     Enabled-Ability: true
     Lore:
@@ -130,6 +133,7 @@ Suits:
   Ghostly:
     Name: '&6Ghostly Skeleton Suit'
     Material: SKELETON_SKULL
+    GUI-Name: Ghostly Skeleton Suit
     Enabled: true
     Enabled-Ability: true
     Lore:
@@ -172,6 +176,7 @@ Suits:
   Disco:
     Name: '&6Disco Suit'
     Material: LEATHER_HELMET:#FF0000
+    GUI-Name: Disco Suit
     Enabled: true
     Enabled-Ability: true
     Lore:
@@ -214,6 +219,7 @@ Suits:
   Mermaid:
     Name: '&6Mermaid Suit'
     Material: head:aa36d682f9152a98e53cbf3d583b59df8f024e184531c97c2ea25816d1288f
+    GUI-Name: Mermaid Suit
     Enabled: true
     Enabled-Ability: true
     Lore:
@@ -257,6 +263,7 @@ Suits:
   Spooderman:
     Name: '&6Spooderman Suit'
     Material: head:9f2f7ebd9e263c939f54f939c9e2bcb18d4431f5577c389d6cbcf1371b11d
+    GUI-Name: Spooderman Suit
     Enabled: true
     Cooldown: 0
     Enabled-Ability: true
@@ -300,6 +307,7 @@ Suits:
   Warrior:
     Name: '&6Warrior Suit'
     Material: head:38f56b7f7ac16046a9816e57c2c3296420ccddb7cc51b1c0de8075a816b747d9
+    GUI-Name: Warrior Suit
     Enabled: true
     Cooldown: 0
     Enabled-Ability: true
@@ -344,6 +352,7 @@ Suits:
   Necromancer:
     Name: '&6Necromancer Suit'
     Material: head:9ddbd0bb9622ce124dabb6ba3baa9a9ea71430f870fec15b3ea81f1961a412b2
+    GUI-Name: Necromancer Suit
     Enabled: true
     Cooldown: 0
     Enabled-Ability: true
@@ -387,6 +396,7 @@ Suits:
   Thor:
     Name: '&6Thor Suit'
     Material: head:2a9f83329a2e475a75335b3949aa4d054f9de413bfb28aa60de2e5259ecaad1
+    GUI-Name: Thor Suit
     Enabled: true
     Cooldown: 0
     Enabled-Ability: true
@@ -430,6 +440,7 @@ Suits:
   Baker:
     Name: '&6Baker Suit'
     Material: head:b8dea622fb0fbbd2639384c1604f5f1a3c111aa993447319fbac494bff4477
+    GUI-Name: Baker Suit
     Enabled: true
     Cooldown: 0
     Enabled-Ability: true
@@ -474,6 +485,7 @@ Suits:
   Bumblebee:
     Name: '&6Bumblebee Suit'
     Material: head:bf92d3f385cc16c77675a46de3e833ac17c74ada3e1946ef7021ecdbf9f1ba
+    GUI-Name: Bumblebee Suit
     Enabled: true
     Cooldown: 0
     Enabled-Ability: true
@@ -517,6 +529,7 @@ Suits:
   Firefighter:
     Name: '&6Firefighter Suit'
     Material: head:7e9b8d13ae2b8e24b8a06fc982b2628a8131d1b16d6deb9cf31fb633f8ca2e
+    GUI-Name: Firefighter Suit
     Enabled: true
     Cooldown: 0
     Enabled-Ability: true
@@ -559,6 +572,7 @@ Suits:
   Plumber:
     Name: '&6Plumber Suit'
     Material: head:6f7eb75e5542cc4937aaad5bb8657393eaf0265006eac1dc96691f32e16437
+    GUI-Name: Plumber Suit
     Enabled: true
     Cooldown: 0
     Enabled-Ability: true
@@ -601,6 +615,7 @@ Suits:
   Ice Walker:
     Name: '&6Ice Walker Suit'
     Material: head:371c7c94da4f86a8fe6ea3a5b2f7dad24731ac420ef47ca4c1c766dea60accc
+    GUI-Name: Ice Walker Suit
     Enabled: true
     Enabled-Ability: true
     Lore:
@@ -644,6 +659,7 @@ Suits:
   Vampire:
     Name: '&6Vampire Suit'
     Material: head:8d44756e0b4ece8d746296a3d5e297e1415f4ba17647ffe228385383d161a9
+    GUI-Name: Vampire Suit
     Enabled: true
     Enabled-Ability: true
     Lore:

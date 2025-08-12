@@ -10,17 +10,52 @@
 # REMEMBER TO KEEP PERIODICAL BACKUPS.
 #
 regions:
-    pvp:
-        min: {x: 208.0, y: 115.0, z: -42.0}
-        max: {x: 222.0, y: 134.0, z: -13.0}
+    spawn:
+        min: {x: 72, y: 87, z: -226}
+        max: {x: 356, y: 229, z: 85}
         members: {}
-        flags: {pvp: allow}
+        flags: {other-explosion: deny, lava-fire: deny, water-flow: deny, invincible: allow,
+            use: allow, snow-fall: deny, leaf-decay: deny, firework-damage: deny,
+            coral-fade: deny, wind-charge-burst: deny, mob-damage: deny, ravager-grief: deny,
+            use-anvil: deny, mushroom-growth: deny, respawn-anchors: deny, lightning: deny,
+            wither-damage: deny, ice-form: deny, enderman-grief: deny, pvp: deny,
+            mob-spawning: deny, moisture-change: deny, crop-growth: deny, natural-hunger-drain: deny,
+            creeper-explosion: deny, vine-growth: deny, snow-melt: deny, tnt: deny,
+            entity-item-frame-destroy: deny, ghast-fireball: deny, natural-health-regen: allow,
+            frosted-ice-form: deny, mycelium-spread: deny, block-trampling: deny,
+            ice-melt: deny, vehicle-destroy: deny, interact: allow, chest-access: allow,
+            fire-spread: deny, enderdragon-block-damage: deny, sculk-growth: deny,
+            vehicle-place: deny, snowman-trails: deny, rock-growth: deny, entity-painting-destroy: deny,
+            breeze-charge-explosion: deny, use-dripleaf: deny, item-drop: deny, soil-dry: deny,
+            exp-drops: deny, copper-fade: deny, fall-damage: deny, item-pickup: deny,
+            item-frame-rotation: deny, frosted-ice-melt: deny, lava-flow: deny, grass-growth: deny}
         owners: {}
         type: cuboid
-        priority: 15
+        priority: 5
+    catchmepls:
+        min: {x: 81, y: 17, z: -253}
+        max: {x: 346, y: 105, z: 75}
+        members: {}
+        flags:
+            entry: allow
+            teleport-on-entry: {world: thebridge_world, x: 195.0, y: 116.0, z: -31.0,
+                pitch: 0.0, yaw: 0.0}
+            greeting: Trust me, you don't want to fall down there!
+        owners: {}
+        type: cuboid
+        priority: 0
+    stickfight:
+        min: {x: 208, y: 115, z: -42}
+        max: {x: 222, y: 132, z: -13}
+        members: {}
+        flags: {invincible: deny, pvp: allow, greeting-title: Entering StickFight!,
+            farewell-title: Leaving StickFight!}
+        owners: {}
+        type: cuboid
+        priority: 10
     __global__:
         members: {}
-        flags: {build: deny, fall-damage: deny, use: allow, pvp: deny, chest-access: allow}
+        flags: {}
         owners: {}
         type: global
         priority: 0

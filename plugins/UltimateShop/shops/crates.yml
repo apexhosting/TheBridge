@@ -1,0 +1,93 @@
+settings:
+  menu: 'crates'
+  buy-more: true
+  shop-name: 'Crate Shop'
+  hide-message: false
+
+items:
+  D:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    display-item:
+      material: bannerkey
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: 5000
+        start-apply: 0
+        placeholder: '{amount}$'
+    buy-actions:
+      1:
+        type: console_command
+        command: 'cratereloaded:cr give to {player} BannersCrate'
+  B:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    display-item:
+      material: hatskey
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: 2000
+        start-apply: 0
+        placeholder: '{amount}$'
+    buy-actions:
+      1:
+        type: console_command
+        command: 'cratereloaded:cr give to {player} HatsCrate'
+  C:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    display-item:
+      material: particlekey
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: 3500
+        start-apply: 0
+        placeholder: '{amount}$'
+    buy-actions:
+      1:
+        type: console_command
+        command: 'cratereloaded:cr give to {player} ParticlesCrate'
+  A:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    display-item:
+      material: rewardskey
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: 1000
+        start-apply: 0
+        placeholder: '{amount}$'
+    buy-actions:
+      1:
+        type: console_command
+        command: 'cratereloaded:cr give to {player} RewardsCrate'
+  E:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    display-item:
+      material: tagskey
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: 10000
+        start-apply: 0
+        placeholder: '{amount}$'
+    buy-actions:
+      1:
+        type: console_command
+        command: 'cratereloaded:cr give to {player} TagsCrate'
+        
+buttons:
+  b:
+    display-item:
+      material: player_head
+      skull: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTliZjMyOTJlMTI2YTEwNWI1NGViYTcxM2FhMWIxNTJkNTQxYTFkODkzODgyOWM1NjM2NGQxNzhlZDIyYmYifX19'
+      name: '&cNext page »'
+    actions:
+      1:
+        type: shop_menu
+        shop: 'blocks2'

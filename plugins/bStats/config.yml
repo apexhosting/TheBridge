@@ -2,8 +2,7 @@
 # To honor their work, you should not disable it.
 # This has nearly no effect on the server performance!
 # Check out https://bStats.org/ to learn more :)
+
 enabled: true
-serverUuid: 86e8ec55-7688-49cb-b985-369b3b2f5ba8
+serverUuid: e303e1a8-c946-4018-97e3-a13e0ba14feb
 logFailedRequests: false
-logSentData: false
-logResponseStatusText: false

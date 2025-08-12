@@ -1,0 +1,18 @@
+location: thebridge_world:182.500:120.100:-29.500
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&e&l2v2'
+    height: 0.3
+  - content: '&a%thebridge_arena_Winter_state_pretty%'
+    height: 0.3
+  - content: '%thebridge_arena_Winter_players%/2'
+    height: 0.3
+  - content: '&lWINTER'
+    height: 0.3
+  actions: {}

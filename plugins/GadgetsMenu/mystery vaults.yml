@@ -1,5 +1,5 @@
 Mystery-Vaults:
-  '1':
+  MysteryVault:
     BlockFace: NORTH
     Location:
       world: thebridge_world

@@ -49,7 +49,7 @@ Particles:
     - '&7in lobby.'
   Magic Crit:
     Name: '&9Magic Crit Particle'
-    Material: POTION:8204
+    Material: SPLASH_POTION:8204
     Mystery Dust: 20
     Rarity: Rare
     Enabled: true

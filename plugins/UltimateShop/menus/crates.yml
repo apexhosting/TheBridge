@@ -1,0 +1,28 @@
+title: 'Crate Shop'
+size: 18
+
+open-actions:
+  1:
+    type: sound
+    sound: item.book.page_turn
+
+layout:
+  - 'A0B0C0D0E0'
+  - '000304000'
+
+buttons:
+  3:
+    display-item:
+      material: REDSTONE
+      name: '&cClose'
+    actions:
+      1:
+        type: close
+  4:
+    display-item:
+      material: ARROW
+      name: '&cKits Shop'
+    actions:
+      1:
+        type: shop_menu
+        shop: kits

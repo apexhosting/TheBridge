@@ -1,0 +1,18 @@
+location: thebridge_world:184.500:120.100:-26.500
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&4&l4v4'
+    height: 0.3
+  - content: '&a%thebridge_arena_Temple_state_pretty%'
+    height: 0.3
+  - content: '%thebridge_arena_Temple_players%/8'
+    height: 0.3
+  - content: '&8&lTEMPLE'
+    height: 0.3
+  actions: {}

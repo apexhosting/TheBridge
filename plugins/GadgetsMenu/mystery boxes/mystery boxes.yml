@@ -163,11 +163,12 @@ Mystery-Boxes:
       Line-2: '&e&lRight Click'
     Individual-Holograms:
       Enabled: true
+      Offset-Height: 1.21
       Available-Mystery-Boxes:
       - '&c{MYSTERY_BOXES} Available'
       - '&f{MYSTERY_BOXES} Available'
       Zero-Mystery-Box-Available: '&cNo Box Available'
-    Hologram-Height: 0.26
+    Hologram-Height: 1.21
   Broadcast:
     Opening-Mystery-Box:
       Enabled: true
@@ -225,92 +226,10 @@ Mystery-Boxes:
       Five-Star: '&fYou found a &e✰✰✰✰✰ &fMystery Box!'
   Types:
     Normal-Mystery-Box:
-      Name: '&aMystery Box'
-      Material: ENDER_CHEST
-      Lore:
-        Expiry-Date: '&cExpires in {EXPIRY_DATE}'
-        Never-Expired: '&7This has no expiration date.'
-        Quality:
-          One-Star:
-          - '&7This box contains one of the following:'
-          - ''
-          - '&aCommon {ITEM_ONE}'
-          - '&aCommon {ITEM_TWO}'
-          - '&aCommon {ITEM_THREE}'
-          - '&aCommon {ITEM_FOUR}'
-          - '&9Rare {ITEM_FIVE}'
-          - '&5Epic {ITEM_SIX}'
-          - '&6Legendary {ITEM_SEVEN}'
-          - ''
-          - '&7Quality: &e✰&7✰✰✰✰'
-          - '{EXPIRY_DATE}'
-          - ''
-          - '&eClick to open!'
-          Two-Star:
-          - '&7This box contains one of the following:'
-          - ''
-          - '&aCommon {ITEM_ONE}'
-          - '&aCommon {ITEM_TWO}'
-          - '&aCommon {ITEM_THREE}'
-          - '&9Rare {ITEM_FOUR}'
-          - '&9Rare {ITEM_FIVE}'
-          - '&5Epic {ITEM_SIX}'
-          - '&6Legendary {ITEM_SEVEN}'
-          - ''
-          - '&7Quality: &e✰✰&7✰✰✰'
-          - '{EXPIRY_DATE}'
-          - ''
-          - '&eClick to open!'
-          Three-Star:
-          - '&7This box contains one of the following:'
-          - ''
-          - '&aCommon {ITEM_ONE}'
-          - '&aCommon {ITEM_TWO}'
-          - '&9Rare {ITEM_THREE}'
-          - '&9Rare {ITEM_FOUR}'
-          - '&5Epic {ITEM_FIVE}'
-          - '&5Epic {ITEM_SIX}'
-          - '&6Legendary {ITEM_SEVEN}'
-          - ''
-          - '&7Quality: &e✰✰✰&7✰✰'
-          - '{EXPIRY_DATE}'
-          - ''
-          - '&eClick to open!'
-          Four-Star:
-          - '&7This box contains one of the following:'
-          - ''
-          - '&aCommon {ITEM_ONE}'
-          - '&9Rare {ITEM_TWO}'
-          - '&5Epic {ITEM_THREE}'
-          - '&5Epic {ITEM_FOUR}'
-          - '&6Legendary {ITEM_FIVE}'
-          - '&6Legendary {ITEM_SIX}'
-          - '&6Legendary {ITEM_SEVEN}'
-          - ''
-          - '&7Quality: &e✰✰✰✰&7✰'
-          - '{EXPIRY_DATE}'
-          - ''
-          - '&eClick to open!'
-          Five-Star:
-          - '&7This box contains one of the following:'
-          - ''
-          - '&9Rare {ITEM_ONE}'
-          - '&5Epic {ITEM_TWO}'
-          - '&5Epic {ITEM_THREE}'
-          - '&6Legendary {ITEM_FOUR}'
-          - '&6Legendary {ITEM_FIVE}'
-          - '&6Legendary {ITEM_SIX}'
-          - '&6Legendary {ITEM_SEVEN}'
-          - ''
-          - '&7Quality: &e✰✰✰✰✰'
-          - '{EXPIRY_DATE}'
-          - ''
-          - '&eClick to open!'
-    Gifted-Mystery-Box:
-      Name: '&dGifted Mystery Box'
-      Material: ENDER_CHEST
-      Lore:
-        One-Star:
+      One-Star:
+        Name: '&aMystery Box'
+        Material: ENDER_CHEST
+        Lore:
         - '&7This box contains one of the following:'
         - ''
         - '&aCommon {ITEM_ONE}'
@@ -318,7 +237,101 @@ Mystery-Boxes:
         - '&aCommon {ITEM_THREE}'
         - '&aCommon {ITEM_FOUR}'
         - '&9Rare {ITEM_FIVE}'
-        - '&5Epic {ITEM_SIX}'''
+        - '&5Epic {ITEM_SIX}'
+        - '&6Legendary {ITEM_SEVEN}'
+        - ''
+        - '&7Quality: &e✰&7✰✰✰✰'
+        - '{EXPIRY_DATE}'
+        - ''
+        - '&eClick to open!'
+      Two-Star:
+        Name: '&aMystery Box'
+        Material: ENDER_CHEST
+        Lore:
+        - '&7This box contains one of the following:'
+        - ''
+        - '&aCommon {ITEM_ONE}'
+        - '&aCommon {ITEM_TWO}'
+        - '&aCommon {ITEM_THREE}'
+        - '&9Rare {ITEM_FOUR}'
+        - '&9Rare {ITEM_FIVE}'
+        - '&5Epic {ITEM_SIX}'
+        - '&6Legendary {ITEM_SEVEN}'
+        - ''
+        - '&7Quality: &e✰✰&7✰✰✰'
+        - '{EXPIRY_DATE}'
+        - ''
+        - '&eClick to open!'
+      Three-Star:
+        Name: '&aMystery Box'
+        Material: ENDER_CHEST
+        Lore:
+        - '&7This box contains one of the following:'
+        - ''
+        - '&aCommon {ITEM_ONE}'
+        - '&aCommon {ITEM_TWO}'
+        - '&9Rare {ITEM_THREE}'
+        - '&9Rare {ITEM_FOUR}'
+        - '&5Epic {ITEM_FIVE}'
+        - '&5Epic {ITEM_SIX}'
+        - '&6Legendary {ITEM_SEVEN}'
+        - ''
+        - '&7Quality: &e✰✰✰&7✰✰'
+        - '{EXPIRY_DATE}'
+        - ''
+        - '&eClick to open!'
+      Four-Star:
+        Name: '&aMystery Box'
+        Material: ENDER_CHEST
+        Lore:
+        - '&7This box contains one of the following:'
+        - ''
+        - '&aCommon {ITEM_ONE}'
+        - '&9Rare {ITEM_TWO}'
+        - '&5Epic {ITEM_THREE}'
+        - '&5Epic {ITEM_FOUR}'
+        - '&6Legendary {ITEM_FIVE}'
+        - '&6Legendary {ITEM_SIX}'
+        - '&6Legendary {ITEM_SEVEN}'
+        - ''
+        - '&7Quality: &e✰✰✰✰&7✰'
+        - '{EXPIRY_DATE}'
+        - ''
+        - '&eClick to open!'
+      Five-Star:
+        Name: '&aMystery Box'
+        Material: ENDER_CHEST
+        Lore:
+        - '&7This box contains one of the following:'
+        - ''
+        - '&9Rare {ITEM_ONE}'
+        - '&5Epic {ITEM_TWO}'
+        - '&5Epic {ITEM_THREE}'
+        - '&6Legendary {ITEM_FOUR}'
+        - '&6Legendary {ITEM_FIVE}'
+        - '&6Legendary {ITEM_SIX}'
+        - '&6Legendary {ITEM_SEVEN}'
+        - ''
+        - '&7Quality: &e✰✰✰✰✰'
+        - '{EXPIRY_DATE}'
+        - ''
+        - '&eClick to open!'
+      Messages:
+        Expiry-Date: '&cExpires in {EXPIRY_DATE}'
+        Never-Expired: '&7This has no expiration date.'
+    Gifted-Mystery-Box:
+      One-Star:
+        Name: '&dGifted Mystery Box'
+        Material: ENDER_CHEST
+        Lore:
+        - '&7This box contains one of the following:'
+        - ''
+        - '&aCommon {ITEM_ONE}'
+        - '&aCommon {ITEM_TWO}'
+        - '&aCommon {ITEM_THREE}'
+        - '&aCommon {ITEM_FOUR}'
+        - '&9Rare {ITEM_FIVE}'
+        - '&5Epic {ITEM_SIX}'
         - '&6Legendary {ITEM_SEVEN}'
         - ''
         - '&7Quality: &e✰&7✰✰✰✰'
@@ -327,7 +340,10 @@ Mystery-Boxes:
         - '&7{SENDER}'
         - ''
         - '&eClick to open!'
-        Two-Star:
+      Two-Star:
+        Name: '&dGifted Mystery Box'
+        Material: ENDER_CHEST
+        Lore:
         - '&7This box contains one of the following:'
         - ''
         - '&aCommon {ITEM_ONE}'
@@ -344,7 +360,10 @@ Mystery-Boxes:
         - '&7{SENDER}'
         - ''
         - '&eClick to open!'
-        Three-Star:
+      Three-Star:
+        Name: '&dGifted Mystery Box'
+        Material: ENDER_CHEST
+        Lore:
         - '&7This box contains one of the following:'
         - ''
         - '&aCommon {ITEM_ONE}'
@@ -361,7 +380,10 @@ Mystery-Boxes:
         - '&7{SENDER}'
         - ''
         - '&eClick to open!'
-        Four-Star:
+      Four-Star:
+        Name: '&dGifted Mystery Box'
+        Material: ENDER_CHEST
+        Lore:
         - '&7This box contains one of the following:'
         - ''
         - '&aCommon {ITEM_ONE}'
@@ -378,7 +400,10 @@ Mystery-Boxes:
         - '&7{SENDER}'
         - ''
         - '&eClick to open!'
-        Five-Star:
+      Five-Star:
+        Name: '&dGifted Mystery Box'
+        Material: ENDER_CHEST
+        Lore:
         - '&7This box contains one of the following:'
         - ''
         - '&9Rare {ITEM_ONE}'
