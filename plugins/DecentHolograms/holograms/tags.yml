@@ -1,0 +1,14 @@
+location: thebridge_world:199.324:118.500:-41.766
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&eUse to manage!'
+    height: 0.3
+  - content: '&a&lTAGS'
+    height: 0.3
+  actions: {}

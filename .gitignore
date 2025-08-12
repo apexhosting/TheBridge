@@ -1,0 +1,8 @@
+arenas_world/players/*
+thebridge_world/playerdata/*
+thebridge_world/advancements/*
+plugins/Essentials/userdata/*
+plugins/DeluxeTags/userdata/*
+plugins/CrateReloaded/logs/*
+logs/*
+ops.json

@@ -1,52 +1,49 @@
 # --{ =-=-=-=-=-=-=-=-=-= ItemJoin's Custom Item Configurations, by RockinChaos =-=-=-=-=-=-=-=-=-= }--
 # See the tutorial page for a more in-depth explanation; https://github.com/RockinChaos/ItemJoin/wiki
 # Join the discord for easy plugin support; https://discord.gg/D5FnJ7C
-# 
+
 # Modifying the Version will cause this file to break and regenerate.
 items-Version: 8
+
+# General options that apply to the custom items' functionality.
 items-Delay: 2
-items-Overwrite: true
+items-Overwrite: false
 items-Spamming: false
 items-RestrictCount: false
+
+# This is the section where the custom items created will be stored.
+# All created items should be saved under the 'items' section for each 'custom-item' subsection.
 items:
-  arena-selector:
-    id: COMPASS
+  item_1:
+    id: RECOVERY_COMPASS
     slot: 4
     name: '&c&lARENA SELECTOR'
     lore:
     - '&eRight click to open!'
-    interact:
+    interact-right:
     - 'player: tb arenas'
-    commands-sound: NOTE_PLING
-    commands-particle: FIREWORK:BLACK:RED:BURST:10
-    commands-sequence: SEQUENTIAL
+    commands-sound: BLOCK.DISPENSER.DISPENSE
+    commands-particle: FIREWORK:10
     commands-cooldown: 5
-    cooldown-message: '&7[&cCore&7] &7[&a%item%&7] &7is on cooldown for &c%timeleft%
-      &7seconds..'
-    attributes: '{GENERIC_ATTACK_DAMAGE:15.2}'
-    enchantment: DURABILITY:3
-    itemflags: unbreakable, hide-attributes, self-drops, death-drops, CreativeBypass
-    triggers: join, respawn, world-switch, region-enter
+    cooldown-message: '&7[&cCore&7] [&a%item%&7] is on cooldown for &c%timeleft%&7
+      seconds..'
+    itemflags: UNBREAKABLE, HIDE-ATTRIBUTES, HIDE-ENCHANTS, DEATH-DROPS, SELF-DROPS,
+      CREATIVEBYPASS
+    triggers: JOIN, RESPAWN, WORLD-SWITCH, REGION-ENTER
     permission-node: itemjoin.selector
-    enabled-regions: region1, region2
+    enabled-regions: UNDEFINED
     enabled-worlds: thebridge_world
-  stick:
+    disabled-worlds: TB-Forest, arenas_world
+  item_2:
     id: STICK
     slot: 8
     name: '&e&lSTICK FIGHT'
     lore:
     - '&cUse this to hit your friends!'
-    interact:
-    - ''
-    commands-sound: NOTE_PLING
-    commands-particle: FIREWORK:BLACK:RED:BURST:10
-    commands-sequence: SEQUENTIAL
-    commands-cooldown: 8
-    cooldown-message: '&7[&cCore&7] &7[&a%item%&7] &7is on cooldown for &c%timeleft%
-      &7seconds..'
-    enchantment: DAMAGE_ALL:1, KNOCKBACK:1
-    itemflags: unbreakable, hide-attributes, self-drops, death-drops, CreativeBypass
-    triggers: join, respawn, world-switch, region-enter
+    itemflags: UNBREAKABLE, HIDE-ATTRIBUTES, HIDE-ENCHANTS, DEATH-DROPS, SELF-DROPS,
+      CREATIVEBYPASS
+    triggers: JOIN, RESPAWN, WORLD-SWITCH, REGION-ENTER
     permission-node: itemjoin.stick
-    enabled-regions: region1, region2
-    enabled-worlds: thebridge_world
+    enabled-regions: stickfight, spawn
+    enabled-worlds: THEBRIDGE_WORLD
+    disabled-worlds: TB-Forest, arenas_world

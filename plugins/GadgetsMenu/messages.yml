@@ -1,22 +1,46 @@
+Prefix: '&3GadgetsMenu &6» &r'
 GUI-Menus:
-  Mystery-Vault-Menu:
+  Main: Main
+  Hats: Hats
+  Animated Hats: Animated Hats
+  Particles: Particles
+  Suits: Suits
+  Gadgets: Gadgets
+  Pets: Pets
+  Morphs: Morphs
+  Banners: Banners
+  Emotes: Emotes
+  Cloaks: Cloaks
+  Purchase-Menu:
+    GUI-Name: Confirm Purchase
     Items:
-      Gift-Inventory:
-        Name: '&aGift Inventory'
-        Material: head:d2ac1c51807e261c12c4f2adbad36b8b2c497c277f7223ec244cb4608c59c
-        Show: true
-        Slot: 48
+      Confirm:
+        Name: '&aConfirm'
+        Material: LIME_TERRACOTTA
+        Lore: ''
+      Cancel:
+        Name: '&cCancel'
+        Material: RED_TERRACOTTA
+        Lore: ''
+  Confirm-Open-Mystery-Box-Menu:
+    GUI-Name: Confirm Open
+    Items:
+      Open:
+        Name: '&aOpen'
+        Material: GREEN_WOOL
         Lore:
-        - '&7Send gifts to your friends and'
-        - '&7gain better friendship in return!'
+        - '&7Opens the Mystery Box.'
         - ''
-        - '&7Gift packs you purchase will be'
-        - '&7stored here.'
-        - ''
-        - '&7Gifts sent: &e{GIFT_SENT}'
-        - '&7Gifts received: &e{GIFT_RECEIVED}'
-        - ''
-        - '&eClick to view your gift inventory!'
+        - '&7This cannot be undone!'
+      Cancel:
+        Name: '&cCancel'
+        Material: RED_WOOL
+        Lore:
+        - '&7Takes you back to the'
+        - '&7Mystery Box listing.'
+  Mystery-Vault-Menu:
+    GUI-Name: Mystery Vault
+    Items:
       Error:
         Name: '&cERROR!'
         Material: RED_STAINED_GLASS_PANE
@@ -60,6 +84,22 @@ GUI-Menus:
         - ''
         - '&7You have: &b{MYSTERY_DUST} Mystery Dust'
         - '&eClick to open the Crafting menu.'
+      Gift-Inventory:
+        Name: '&aGift Inventory'
+        Material: head:d2ac1c51807e261c12c4f2adbad36b8b2c497c277f7223ec244cb4608c59c
+        Show: true
+        Slot: 48
+        Lore:
+        - '&7Send gifts to your friends and'
+        - '&7gain better friendship in return!'
+        - ''
+        - '&7Gift packs you purchase will be'
+        - '&7stored here.'
+        - ''
+        - '&7Gifts sent: &e{GIFT_SENT}'
+        - '&7Gifts received: &e{GIFT_RECEIVED}'
+        - ''
+        - '&eClick to view your gift inventory!'
       Animations:
         Name: '&aAnimations'
         Material: REDSTONE
@@ -77,51 +117,14 @@ GUI-Menus:
         Lore:
         - '&7Open multiple boxes at the'
         - '&7same time!'
-    GUI-Name: Mystery Vault
-  Main: Main
-  Hats: Hats
-  Animated Hats: Animated Hats
-  Particles: Particles
-  Suits: Suits
-  Gadgets: Gadgets
-  Pets: Pets
-  Morphs: Morphs
-  Banners: Banners
-  Emotes: Emotes
-  Cloaks: Cloaks
-  Purchase-Menu:
-    GUI-Name: Confirm Purchase
-    Items:
-      Confirm:
-        Name: '&aConfirm'
-        Material: LIME_TERRACOTTA
-        Lore: ''
-      Cancel:
-        Name: '&cCancel'
-        Material: RED_TERRACOTTA
-        Lore: ''
-  Confirm-Open-Mystery-Box-Menu:
-    GUI-Name: Confirm Open
-    Items:
-      Open:
-        Name: '&aOpen'
-        Material: GREEN_WOOL
-        Lore:
-        - '&7Opens the Mystery Box.'
-        - ''
-        - '&7This cannot be undone!'
-      Cancel:
-        Name: '&cCancel'
-        Material: RED_WOOL
-        Lore:
-        - '&7Takes you back to the'
-        - '&7Mystery Box listing.'
   Mystery-Box-Crafting-Menu:
     GUI-Name: Mystery Box Crafting
     Items:
       1-Star:
         Name: '&bMystery Box #1'
         Material: ENDER_CHEST
+        Show: true
+        Slot: 9
         Price: 100
         Lore:
         - '&7This Mystery Box contains of'
@@ -136,6 +139,8 @@ GUI-Menus:
       2-Star:
         Name: '&bMystery Box #2'
         Material: ENDER_CHEST
+        Show: true
+        Slot: 11
         Price: 200
         Lore:
         - '&7This Mystery Box contains of'
@@ -150,6 +155,8 @@ GUI-Menus:
       3-Star:
         Name: '&bMystery Box #3'
         Material: ENDER_CHEST
+        Show: true
+        Slot: 13
         Price: 300
         Lore:
         - '&7This Mystery Box contains of'
@@ -164,6 +171,8 @@ GUI-Menus:
       4-Star:
         Name: '&bMystery Box #4'
         Material: ENDER_CHEST
+        Show: true
+        Slot: 15
         Price: 400
         Lore:
         - '&7This Mystery Box contains of'
@@ -178,6 +187,8 @@ GUI-Menus:
       5-Star:
         Name: '&bMystery Box #5'
         Material: ENDER_CHEST
+        Show: true
+        Slot: 17
         Price: 550
         Lore:
         - '&7This Mystery Box contains of'
@@ -310,7 +321,6 @@ GUI-Menus:
         Name: '&cCancel'
         Material: RED_TERRACOTTA
         Lore: ''
-Prefix: '&3GadgetsMenu &6» &r'
 Items:
   Go-Back:
     Name: '&eGo Back'
@@ -341,7 +351,7 @@ Items:
     Show-In-Lore: true
     Lore:
     - ''
-    - '&7Unlocked: &c{HASPERMISSION}/{SIZE} &8({PERCENTAGE}%)'
+    - '&7Unlocked: &c{UNLOCKED_ITEMS}/{SIZE} &8({PERCENTAGE}%)'
     - ''
     - '&eClick to browse!'
   Settings:
@@ -561,6 +571,10 @@ Scanning-Player-Data-Files: '{PREFIX}&eScanning player data files...'
 Deleted-Player-Data-Files: '{PREFIX}&c{DELETED_FILES} &efile(s) hav been deleted and
   &a{NON_DELETED_FILES} &efile(s) left.'
 Folder-Is-Empty: '{PREFIX}&cDoesn''t find any player data files.'
+Cosmetic-Usage-Is-Disabled: '{PREFIX}&cYou''re not allowed to equip cosmetics at the
+  moment.'
+Target-Player-No-Permission: '{PREFIX}&c{PLAYER} does not have the required permissions
+  to equip this cosmetic.'
 Banners-Are-Disabled: '{PREFIX}&cCosmetic banners are disabled!'
 Cloaks-Are-Disabled: '{PREFIX}&cCosmetic cloaks are disabled!'
 Emotes-Are-Disabled: '{PREFIX}&cCosmetic emotes are disabled!'
@@ -631,6 +645,8 @@ Player-Not-Found: '{PREFIX}&cPlayer not found!'
 Player-Is-Offline: '{PREFIX}&cThis player is currently offline!'
 Plugin-Reloaded: '{PREFIX}&3GadgetsMenu plugin has been reloaded.'
 Reloading-Plugin: '{PREFIX}&3Reloading plugin...'
+Failed-To-Reload-Plugin: '{PREFIX}&cUnable to reload GadgetsMenu plugin. The plugin
+  has been disabled. You need to restart the server to re-enable the plugin.'
 Required-Number-Format: '{PREFIX}&cA number is required!'
 Required-Positive-Number: '{PREFIX}&cA positive number is required!'
 Target-A-Block: '{PREFIX}&cYou must target a block!'
@@ -647,6 +663,8 @@ Remove-Helmet-To-Equip-Animated-Hat: '{PREFIX}&cYou must remove your helmet to e
 Remove-Helmet-To-Equip-Banner: '{PREFIX}&cYou must remove your helmet to equip banner!'
 Remove-Helmet-To-Equip-Emote: '{PREFIX}&cYou must remove your helmet to equip emote!'
 Remove-Armor-To-Equip-Suit: '{PREFIX}&cYou must remove your armor to equip suit!'
+Reset-Pet-Name: '&eSuccessfully reset the pet name.'
+Reset-Pet-Name-For-Player: '&eSuccessfully reset {PLAYER}''s pet name.'
 Failed-To-Purchase: '&cFailed to get your purchase item!'
 Item-Unpurchasable: '{PREFIX}&cYou can''t purchase this item!'
 Player-Not-Enough-MysteryDust: '{PREFIX}&cYou only have &b{MYSTERY_DUST} &cmystery
@@ -761,4 +779,5 @@ Day: day
 Days: days
 No-Cosmetic-Equipped: none
 No-Recent-Loot-Found: none
+Invalid: Invalid
 Loading: '&cLoading...'

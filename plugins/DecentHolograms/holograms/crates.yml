@@ -1,0 +1,16 @@
+location: thebridge_world:194.448:121.116:-39.300
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&a&lCRATES'
+    height: 0.3
+  - content: Claim your rewards &ahere!
+    height: 0.3
+  - content: '&eGet crates by winning games!'
+    height: 0.3
+  actions: {}

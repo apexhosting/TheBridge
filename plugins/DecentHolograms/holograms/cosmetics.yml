@@ -1,0 +1,14 @@
+location: thebridge_world:190.584:118.500:-40.466
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&eUse to manage!'
+    height: 0.3
+  - content: '&b&lCOSMETICS'
+    height: 0.3
+  actions: {}

@@ -1,0 +1,18 @@
+location: thebridge_world:186.500:120.100:-24.500
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&0&l8v8'
+    height: 0.3
+  - content: '&a%thebridge_arena_Festival_state_pretty%'
+    height: 0.3
+  - content: '%thebridge_arena_Festival_players%/16'
+    height: 0.3
+  - content: '&5&lFESTIVAL'
+    height: 0.3
+  actions: {}

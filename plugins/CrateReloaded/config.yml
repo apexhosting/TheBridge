@@ -18,8 +18,16 @@ prefix: '&8[&bCrates&8]&e'
 # https://github.com/Hazebyte/CrateReloaded/blob/master/language
 locale: en
 
-# Systematic recording of events
-logger: false
+# Allows logger to write to a file
+logger:
+  enable: true
+  # The format of the data. e.g. json, xml
+  format: json
+  level: fine
+
+# Report errors
+error-reporting:
+  enable: true
 
 # Decimal format that determines the number of decimals
 # e.g. 3.14 = #.##, 2.5 = #.#
@@ -27,6 +35,9 @@ decimal-format: '#'
 
 # How long a player has to wait between actions
 cooldown: 1.0
+
+# The plugin to utilize for holograms (HolographicDisplays or CMI)
+hologram-plugin: 'HolographicDisplays'
 
 # Creative Control
 # Prevents players from duplicating keys with creative gamemode.
@@ -46,9 +57,7 @@ date-format: 'E, dd MMM yyyy HH:mm:ss z'
 
 # Claim
 claim:
-  # The command prefix. DO NOT MODIFY.
-  # ONLY TO BE CHANGED IF PREFIX IS CONFLICTING
-  command: 'cr'
+  enable: true
 
   # The maximum amount of rewards a player can claim
   # The maximum amount a player can claim is the minimum of either their inventory space or this limit.
@@ -56,10 +65,6 @@ claim:
 
   # Menu name
   menu: 'Claim Rewards!'
-
-  # If the inventory is full, let the claim manager handle it.
-  # Otherwise, it will drop to the ground.
-  handle-full-inventory: true
 
   # Remind users that they have rewards to claim
   reminder:
@@ -101,9 +106,12 @@ crate:
   # Are players allowed to put crates into crafting containers
   craft: false
 
+  # Are players allowed to put crate items into item frames
+  item-frame: false
+
   # Animation Exiting
   # Allows players to exit animations that have not yet been completed
-  peri-exit: false
+  early-animation-exit: false
 
   # Length of CSGO animation
   csgo: 6
@@ -126,7 +134,8 @@ crate:
     # It is used to close the inventory
     close: 'MUSIC_DISC_11 1 name:&4Close! flag:HIDE_POTION_EFFECTS'
 
-    # Next Button
+    # Back Button
+    # It is used to turn the virtual inventory page
     back: 'RED_BED 1 name:&4&lGo_back lore:&eGo_back_to_previous_page.'
 
     # Confirmation Menu Buttons

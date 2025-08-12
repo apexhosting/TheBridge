@@ -2,6 +2,7 @@ Gadgets:
   Fun And Games:
     Name: '&eFun & Games'
     Material: head:b89042082bb7a7618b784ee7605a134c58834e21e374c888937161057f6c7
+    GUI-Name: Fun & Games
     Enabled: true
     Lore:
     - '&7Play games or just'
@@ -336,6 +337,7 @@ Gadgets:
   Mobs And NPCs:
     Name: '&eMobs & NPCs'
     Material: CREEPER_HEAD
+    GUI-Name: Mobs & NPCs
     Enabled: true
     Lore:
     - '&7Spawn and play with wacky'
@@ -439,6 +441,7 @@ Gadgets:
   Movement:
     Name: '&eMovement'
     Material: GOLDEN_BOOTS
+    GUI-Name: Movement
     Enabled: true
     Lore:
     - '&7Change the way you walk,'
@@ -577,6 +580,7 @@ Gadgets:
   Musical:
     Name: '&eMusical'
     Material: JUKEBOX
+    GUI-Name: Musical
     Enabled: true
     Lore:
     - '&7Make some noise with these'
@@ -653,6 +657,10 @@ Gadgets:
         Name: '&6DJ Booth Gadget'
         Material: NOTE_BLOCK
         Duration-Seconds: 60
+        Blacklist:
+        - SAND
+        - GRAVEL
+        - SPAWNER
         Cooldown: 60
         Mystery Dust: 85
         Rarity: Legendary
@@ -668,6 +676,7 @@ Gadgets:
   Projectile:
     Name: '&eProjectile'
     Material: BOW
+    GUI-Name: Projectile
     Enabled: true
     Lore:
     - '&7Fire at will! Shoot your'
@@ -767,6 +776,7 @@ Gadgets:
   Visual:
     Name: '&eVisual'
     Material: head:fec5963e1f78f2f05943f4dd32224661374c220ecfde1e54754f5ee1e555dd
+    GUI-Name: Visual
     Enabled: true
     Lore:
     - '&7Change the way you or the'

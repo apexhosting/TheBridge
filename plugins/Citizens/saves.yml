@@ -1,462 +1,490 @@
 # Citizens NPC Storage
 
-last-created-npc-id: 12
+last-created-npc-id: 8
 npc:
-  '3':
-    metadata:
-      cached-skin-uuid-name: gangmemberjohn
-      cached-skin-uuid: 3ba33a94-a971-430e-bde1-5268e5207535
-    name: §8§lTEMPLE
-    uuid: 1533d05c-cf7f-4b42-b4dc-dcd831e80476
-    traits:
-      inventory: {}
-      sneak:
-        sneaking: false
-      spawned: true
-      scoreboardtrait: {}
-      skintrait:
-        fetchDefaultSkin: true
-        signature: FOSxvDN17i9lYHyqinZwbUz6XsZPBV66Eo5X4nGvZhqCXI2FwgIv4XXsIbWN8n1EBLcbPfCem0a09XrOzxJfESAGlLvV+J8OLQ7n+5dC/Id2pQfmGI9fH0A2nRo4YkuOSEBUgFzV+3MYhCOeGBpjsAEyqQ0z64NqlymAUIqNnexz5Q4aw7aNWGR6CJIduqokPqpAebkbvdcQxUavXsGQFlSiOZj3zCO/koLRETR2Cn6OYaZ89v3ERWQOsyZVtAvCMySYS53EoZDb7IdcllruIK9yMySYw+jf8XcXFFRXAhvM66ntDYfCQzllefU6KO6OQGy67ICULmqrmxjqs6ZfQE4LtmzunGzT26NTlHq6/s54JSqeqTDkuqAJWGxhPHJf2gVyAmjnF98scTt5LQmKFUJRXBdvHaReswwEQPIAWVTh93Z8K0l6iXXaJDmFfqxH7M1UB3s7dq3Uihbv0RAlvqwmcvGEEFDejv4hYucsXSyf2lw88ENo/kzW9o8eBN5/RaNgmMcvV3qqrZDk9jLkCjdMyGZKbW1MQog59A6cGx1Nr/wbyCRcZbDuxmhofJqQ2OrU1I0xV6gdD6sakjf10/fgz+1poXSlwHurHp7nILRE0fZfi2sb8Coj18h6YQ01/EO5Eib1pCWVtuQHxQav6RCE5xW+fTXKFcNe8XBEITo=
-        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTYzNzE2Mzg0MTc3MCwKICAicHJvZmlsZUlkIiA6ICIzYmEzM2E5NGE5NzE0MzBlYmRlMTUyNjhlNTIwNzUzNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJHQU5HTUVNQkVSSk9ITiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9lM2MwNjFjMmRkZjczNzA1Y2VkOTQ1ZTIwMjJmNzBiMzJjNmUwMzI2YWI4NjEyNjRiNmY3ZTNlMzI2NDNlMDE0IgogICAgfQogIH0KfQ==
-        updateSkins: false
-        skinName: gangmemberjohn
-      type: PLAYER
-      location:
-        bodyYaw: -122.83507
-        world: thebridge_world
-        x: '184.524'
-        y: '117.0'
-        z: '-26.3924'
-        yaw: '-122.8351'
-        pitch: '4.0062'
-      owner:
-        uuid: f0e7f028-4955-4dc8-8e40-d334ef0bd19a
-      commandtrait:
-        cost: -1.0
-        executionMode: LINEAR
-        experienceCost: -1.0
-        commands:
-          '0':
-            command: tb join temple
-            hand: RIGHT
-            player: true
-            op: false
-            cooldown: 0
-            globalcooldown: 0
-            n: -1
-            delay: 0
-    traitnames: sneak,type,commandtrait,skintrait,spawned,owner,mounttrait,location,inventory,equipment,scoreboardtrait
-    navigator:
-      speedmodifier: '1.0'
-      avoidwater: false
-      usedefaultstuckaction: true
-  '2':
-    metadata:
-      cached-skin-uuid-name: 60w
-      cached-skin-uuid: b0c901d0-c4de-4e86-a3ab-cf7d2982d647
-    name: §f§lWINTER
-    uuid: 627e1f9c-ff54-4062-8fba-d1f7c255adca
-    traits:
-      inventory: {}
-      sneak:
-        sneaking: false
-      spawned: true
-      scoreboardtrait: {}
-      skintrait:
-        fetchDefaultSkin: true
-        signature: n00/Egiqd1UQKkcSZeQMUbgFMofpMsW3eNUkeLRo85r2uyEZS9J6MR7kKliL4IS2Cy/DfQO60IHHuQ0aWExVb65f5AIoTRZdsgYdwOCcWgZR+H7QnMrmh0GzyuRqz/yfODb/Bgvs7/RNAlMjAANKtO6upDAOxRqrtvU4ZU/9KqqABLzSWVMv8AJlXgdZVD5/Spo2uxrkjBCtB8+FZwx4eQKFpm58Fljv6lMuYR8GM263PHvBNKyXgILTHLuksNr9xX9t9OyIjwY7jnfFtFxzSmURdJ+g6EDTqX46RI7WzoWm208KZOzkIfRJpiv9I7RiA0tB11V3hpRse2O+6E9poz/8mrWD+WSk6fvf6BC2xfmyWbZQATioc+3GGDuw//sfuLMgeRThMrw6hSWNUonsaiH42AYYcHtV5zKwcENv0ZfgUFSAsgFk/uwXCmb2S+puv3PKaQ4CrywFoW+tZRflOlR2dRheubumYJOiw064OJqWRVLu8wtd2vwwMF+/Eh6Ou7iyKs8rtBmj0Y5UdKN+wVzmhxhxb01B5vlqQRVHsybg99VDHJSgRPRSgn2+sGkYETnjpmAB67Y2bHWFmlcvW3J/Z2aB4GcdmmBnyWpVYRODRTPa3kwhjjmgtzQCQJrC5KSV/2Wzm6Gsa26u2mv8lMA1CrykIw9MRDxJaZL0y8Q=
-        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTYzNzE2NDAzMTczOCwKICAicHJvZmlsZUlkIiA6ICJiMGM5MDFkMGM0ZGU0ZTg2YTNhYmNmN2QyOTgyZDY0NyIsCiAgInByb2ZpbGVOYW1lIiA6ICI2MFciLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2M0YTM3ZGNkYTM0N2Y2ZWU1MjViMDYyNDA0MWVhYzk1OWNmODAyMTZmODNjMDg3YjNiOThmYzdmMzRhN2E0MCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9
-        updateSkins: false
-        skinName: 60w
-      type: PLAYER
-      location:
-        bodyYaw: -101.913414
-        world: thebridge_world
-        x: '182.5224'
-        y: '117.0'
-        z: '-29.5346'
-        yaw: '-101.9134'
-        pitch: '4.16'
-      owner:
-        uuid: f0e7f028-4955-4dc8-8e40-d334ef0bd19a
-      commandtrait:
-        cost: -1.0
-        executionMode: LINEAR
-        experienceCost: -1.0
-        commands:
-          '0':
-            command: tb join winter
-            hand: RIGHT
-            player: true
-            op: false
-            cooldown: 0
-            globalcooldown: 0
-            n: -1
-            delay: 0
-    traitnames: sneak,type,spawned,commandtrait,skintrait,owner,mounttrait,location,inventory,scoreboardtrait,equipment
-    navigator:
-      speedmodifier: '1.0'
-      avoidwater: false
-      usedefaultstuckaction: true
-  '1':
-    metadata:
-      cached-skin-uuid-name: paninipower
-      cached-skin-uuid: d917926f-8ace-4135-bb2c-21c912b06ea7
-    name: §6§lPIRATE
-    uuid: b0775e7b-c2ee-4e9d-ab43-e10d92065538
-    traits:
-      inventory: {}
-      sneak:
-        sneaking: false
-      spawned: true
-      scoreboardtrait: {}
-      skintrait:
-        fetchDefaultSkin: true
-        signature: OMJzAlH4nKHtT1yswiKSghynlSNFCqhltRBfc928jhNNw3qvfHwnYzyWU8pkk8hgZ+AmNvnXKqQPCCYj2Q+KWbmKd3o0BPVq2FhheZ+/xbfrShru5nyfJKwwkSagMQOmIfzz75tRF2WhXMMHpitE65pldnL0RW9IHUb9vGI3F0LnTbFZkKwCuKuDg2uzAYfhKwdkk4rktsMLfyqS5d4LuYPwYyV/RfVH0/USWbKKQbeJCl7BSuCdHlpA0YqkU1Om3bvuU5BDPOKGn3bIdxK7ZUIsnENQkIc2tX3CYmPf7jiqnPzZSNUbwP8Lms75XymftD6BPhGheknGjxwM6DAIsfxVIA0qCqhG9AJFHFY25L8JWQ6+4MMtDI/UXuNsKP8Ed3d/b7+WIkNEy8cVM5Nah1OcKtLUi/CZ5UJByqQ2F95HR5e8TiHTU+uUVq8meShmb9DGS9kPSLdKjXk/J2EFrqGmb+QoU57KjXIKTyug0UzVsi4UfkNyu60C/M3ZpteBmo4fM7SuM590x0LjKv8lj6O9GCHoacrWaxrr48OhWwwWqMIOPOMzJpXKzxEuQkZ24aYoY1Y3Rc4VvR+YAL+3s4MjJ9OUaQ79InZsG8PKEZAJO3VKvQhL+LGNFex7EjfGXmHeGsbcnp6wSv3RVtJYA2CmgbGAdQTiWeBNzIlT8qM=
-        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTYzNzE2Mzk0Mjc2NSwKICAicHJvZmlsZUlkIiA6ICJkOTE3OTI2ZjhhY2U0MTM1YmIyYzIxYzkxMmIwNmVhNyIsCiAgInByb2ZpbGVOYW1lIiA6ICJwYW5pbmlwb3dlciIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jMTNiY2QyMjk4YTU1OGU4MmNiZjFlYTQ0NDI2MDZjZDRhODk3YmYzZTMxYjIxYTgxMGE1ODMyOWM5MmQxYmE4IgogICAgfQogIH0KfQ==
-        updateSkins: false
-        skinName: paninipower
-      type: PLAYER
-      location:
-        bodyYaw: 268.52127
-        world: thebridge_world
-        x: '182.6212'
-        y: '117.0'
-        z: '-32.4474'
-        yaw: '268.5213'
-        pitch: '5.2369'
-      owner:
-        uuid: f0e7f028-4955-4dc8-8e40-d334ef0bd19a
-      commandtrait:
-        cost: -1.0
-        executionMode: LINEAR
-        experienceCost: -1.0
-        commands:
-          '0':
-            command: tb join pirate
-            hand: RIGHT
-            player: true
-            op: false
-            cooldown: 0
-            globalcooldown: 0
-            n: -1
-            delay: 0
-    traitnames: sneak,type,commandtrait,skintrait,spawned,owner,mounttrait,location,inventory,equipment,scoreboardtrait
-    navigator:
-      speedmodifier: '1.0'
-      avoidwater: false
-      usedefaultstuckaction: true
   '0':
     metadata:
-      cached-skin-uuid-name: bravo_521
-      cached-skin-uuid: 0e3a6dcd-81eb-4675-87fd-c38e2e15b491
-    name: §2§lFOREST
-    uuid: 6f39327e-a1e3-4133-8aa2-b4063bfca9c5
+      cached-skin-uuid: 783a7c47-c5bc-418a-837e-07131ef07224
+      cached-skin-uuid-name: e134491d-55e3-40d0-b9d0-6b249976b502
+      nameplate-visible: 'false'
+    name: Festival
+    uuid: 473616fd-f9bb-44eb-bfbe-d9bb616959af
     traits:
-      inventory: {}
-      sneak:
-        sneaking: false
-      spawned: true
-      scoreboardtrait: {}
-      skintrait:
-        fetchDefaultSkin: true
-        signature: t4bacdTCpcRZJ4kJjwmZp7w+GROrQW/WvEpbFSvkLWoFvCQlH2cMUFndMrrjFWbTz++/8Avmn0Bw6EZ6KGctnK++h9A0l/SPgU9Rl1h1V4b7aHuf39yuI83Q4bMh6BKwobfE+mRrMEwRkfY7gJ8knE8QFqwWk1rigtB4AyFkCENmJj2ADgKTw/R3YfZjH8A4GrZUfTTGDl7NjtnQGcXKfVRuSvVLJvAu/9DO0QDSafYfHmVZpeNykuhMhWvm7Jd2QP6j6+5kFs8fm6X2LDFVT5mc4v2RLi15QRazp7+UTuyzmRmSM3P6EZq1ISvW4tkPwJQRllQs/Xyi/G2ni5VJny5WUrh7v2FeUK05K3695/XyhbnND1ru5UTjFBHbVwNVsCvThfMMJ/HaiKOLP2Kg+AIoavV1JMbSk2Xmj4Bsvx9IgXn+d20y2BQ+mJYSn8rIaAbttcbLA6jfnLhyE7o/1BKkAQT58S54e6qiC1rHaG9+Yw3eOYjfCIOqwPnPehV9Gd9zSff3tpQhqLsForJeUQBdQ26H3KZOeUgk5O2ebkVHEZDfB/4KEWNiWzu9J+ki5vw4hq6rzTSJrTjKmObutGA0keQpuLtkgbEtqVBgbNb94WCJ1IDPJamDgtzvTD+/bMNrqPhuGAugXOQn/X3tDA/UGrxtkuf6r1LmUZFAcDw=
-        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTYzNzE2MzYxMTgwOSwKICAicHJvZmlsZUlkIiA6ICIwZTNhNmRjZDgxZWI0Njc1ODdmZGMzOGUyZTE1YjQ5MSIsCiAgInByb2ZpbGVOYW1lIiA6ICJicmF2b181MjEiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzc4NWM4YmU4YzUxNTkyZjE1ZTk5NmQ3MDk3Y2E5NDFkNmM0Yjk0M2FiNDdmYTEzNmQxMTAyMGEzZWU0MDEzMiIKICAgIH0KICB9Cn0=
-        updateSkins: false
-        skinName: bravo_521
       type: PLAYER
-      location:
-        bodyYaw: 270.3663
-        world: thebridge_world
-        x: '184.4764'
-        y: '117.0'
-        z: '-35.5186'
-        yaw: '270.3663'
-        pitch: '5.0831'
       owner:
-        uuid: f0e7f028-4955-4dc8-8e40-d334ef0bd19a
-      commandtrait:
-        cost: -1.0
-        executionMode: LINEAR
-        experienceCost: -1.0
-        commands:
-          '0':
-            command: tb join forest
-            hand: RIGHT
-            player: true
-            op: false
-            cooldown: 0
-            globalcooldown: 0
-            n: -1
-            delay: 0
-    traitnames: sneak,type,spawned,skintrait,commandtrait,owner,mounttrait,location,inventory,equipment,scoreboardtrait
-    navigator:
-      speedmodifier: '1.0'
-      avoidwater: false
-      usedefaultstuckaction: true
-  '7':
-    metadata:
-      cached-skin-uuid-name: mummez
-      cached-skin-uuid: e6f0ff98-ae28-4f62-a1de-e50227003e23
-    name: §5§lFESTIVAL
-    uuid: ca559c22-f391-4a78-8cb8-3c957c46f7b6
-    traits:
+        uuid: 5d57dd43-a339-413f-b4d0-9c0ada82691b
+      location:
+        bodyYaw: -145.13608
+        world: thebridge_world
+        x: 186.5
+        y: 117.0
+        z: -24.5
+        yaw: -145.1361
+        pitch: 6.6374
       skintrait:
-        fetchDefaultSkin: true
-        signature: KXiCz/9t5eQ4mpm8aeXO6Vc+JvggyBzotqx83lxE8FnzzJWR6GM1zsLE4BQj4pTA3/Yc/zRnY2FvNJHNlrQj76Zb54D/fd51pDEUSF9v7kqF0nDaTq8J6fnDzttCuyMYGk/rwWi/EVlPPES5jJaQoaJqYATItaZ3vOtWFekGVwQQvph/DvmScDRoEY8M3RjCGoPgU2f8pb195rFmIQ2RDQRXI69AUsqi0hEtkzjqAWAJJYClpIxhEVSFScLeQIpoLx5cMhtz5z90qW8umS8S5geLx+8BTfQHptiMWwWFMdLckGSfUfM2pa9nqHEonYVBiXeAbBAwiUzbgnHxCmfa/nhOEoxoVeTZLTK6dd2wcTtm/7xTRN5vrtAgYSus5ChDJsCLV/r38GSNTKTagtj2AVkwyGNC+ZR3FpTKcmcBUSH77bosaID+7/t0K0h4yzTVYneLdQzZUGU6YzZW90XjzNtbh+V9HTOhGKJvKL6cXaC9YJJyg1Y70Lj1laWp5JwteMwtxFo0UBqpO2vCSlcplEvS7du15FlZI64rbe5bjEyq2mNjtJv/B9WtJB58P49aU2rqxEMJO6xev04S/WlDNbnDT43HXpeiclrniG+kCfmgv9ZOYVprMH4yAzOeRgRlWP4L3YL4PsDpLMWoGpuprpFn9M9A61QNV8GdMW+zaVY=
-        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTYzNzE3MjM5OTMwOSwKICAicHJvZmlsZUlkIiA6ICJlNmYwZmY5OGFlMjg0ZjYyYTFkZWU1MDIyNzAwM2UyMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJNdW1tZXoiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYThkN2U4NTA4MmQxZjdjNDM2ZWE5NTM3MWM4MzljYzQxOTRlNzRjNTE5NDZjOTQwZjVlNmI2NzM2Mzk5Zjc4YiIKICAgIH0sCiAgICAiQ0FQRSIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjM0MGMwZTAzZGQyNGExMWIxNWE4YjMzYzJhN2U5ZTMyYWJiMjA1MWIyNDgxZDBiYTdkZWZkNjM1Y2E3YTkzMyIKICAgIH0KICB9Cn0=
-        updateSkins: false
-        skinName: mummez
-      owner:
-        uuid: f0e7f028-4955-4dc8-8e40-d334ef0bd19a
+        signature: ZmrPyJeWw1sPs9kgjHDXO8S9aqHGpGDle5344r3tMyWcp3qPAA73ChZvz44jLuqarc6bNnbNl+EqmYN4kCldvPzGy+1sSV3KZxi84sQ2d2GIMsC2dfaTkdOZIWCfi/dnz1BSPynmAZnJBoM6bNTCnQ/lxKTXoOwWRG/l4CDaR7J1HgUKzdfmXnzlkRxFpN2fhuuxMeGOct/cICa2aKJw9KQMn7QgjB05VOpHrDBxwR3QFWSEqwxUS9rXndYy+Ls71u5Wcclsn3zRDySCmhHU0V5WidUc6DXgXJY7PtMiMq2fyz2LXgTB5fTE68Qg6+6q1MOMidYvKoYSSfkHipNsfnnCXqgdOLep6DDZMa74VKHw+tfPr0lvb/mmHg8AKrpbsTnfmaP+Zm8hPseZoGTXs6iF7v0ojH/DfobEf2mMzaL4HcnwYJuG5/AOspb6q4nWvTLO4SztgdolZuwZQ5QjyPSNA9+vZQdwnvR7tVKpzP3KGGH+2nW1qYbk1IrEjIwIMUHOEV5xsj3uJcOvYkGmB/CVXg0be6GMBwCHhE16meUAEu/JfjO9/eQQC/xCORugsXR+hKOaO4IoB0Ez6AuY1KQXk7AXMlXnJNpxBiPeJ943AWweXXnDA9Wogkq0b7H1Irh38pxxaxfMUZRhMq/VwDXvX1iFY3Zn+xFb+WdZ4yY=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc0OTU5MDk3MDQxMCwKICAicHJvZmlsZUlkIiA6ICJjM2ZmNTY5OWZlNWI0OTY2YTYzYzdhMTEzNTBjZGIyNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJUZWNobzkwMDAiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODdiNmRjNTNiOWVhNWNhYzY5MzkzODU1Yjk5ZjBhMjZhODljNzg2ZmQ5ODE5NDU3MjMzMmU3ODg2YTBlOWIwMyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9
+        skinName: e134491d-55e3-40d0-b9d0-6b249976b502
+      scoreboardtrait:
+        tags:
+          '0': CITIZENS_NPC
       spawned: true
-      scoreboardtrait: {}
-      inventory: {}
-      location:
-        bodyYaw: 223.60004
-        world: thebridge_world
-        x: '186.6997'
-        y: '117.0'
-        z: '-24.5794'
-        yaw: '223.6'
-        pitch: '4.9291'
-      sneak:
-        sneaking: false
-      type: PLAYER
       commandtrait:
-        cost: -1.0
-        executionMode: LINEAR
-        experienceCost: -1.0
         commands:
-          '0':
+          '1':
             command: tb join Festival
             hand: RIGHT
             player: true
+            npc: false
             op: false
             cooldown: 0
             globalcooldown: 0
             n: -1
             delay: 0
-    traitnames: sneak,type,spawned,skintrait,commandtrait,owner,mounttrait,location,inventory,scoreboardtrait,equipment
+            cost: -1.0
+            experienceCost: -1
+      lookclose:
+        range: 10.0
+        randomPitchRange:
+          '0': 0.0
+          '1': 0.0
+        randomYawRange:
+          '0': 0.0
+          '1': 360.0
+    traitnames: owner,scoreboardtrait,spawned,rotationtrait,commandtrait,skintrait,lookclose,location,type,inventory,poses
     navigator:
-      speedmodifier: '1.0'
+      speedmodifier: 1.0
       avoidwater: false
-      usedefaultstuckaction: true
-  '6':
+      usedefaultstuckaction: false
+  '2':
     metadata:
-      cached-skin-uuid-name: dogcrack
-      cached-skin-uuid: bf466b02-d3ea-4c1f-b870-d3fc4f47e3a2
-    name: §3§lHALL
-    uuid: 7d899147-39c5-4ce7-97bc-0176ef23482a
+      cached-skin-uuid: c0882df3-6c07-4b1e-a561-a0ffd8a033ad
+      cached-skin-uuid-name: 0d11d9d6-30d8-493a-9620-7788f227dd3d
+      nameplate-visible: 'false'
+    name: Winter
+    uuid: 517563e0-9402-4e3e-921a-9c73a4ad161c
     traits:
-      skintrait:
-        fetchDefaultSkin: true
-        signature: iFL+3tWYKHrBVw8txDsbtlTQRU2KEU49qSMssml98/SOGx5XLYrgb3yBOK0XU/MQ/WDegBEBav9Q98QbDMOZ7R/ZtubDZymB7KffXyI4GOa0cFnTWBtn1FiklFh+M0Ti5+Ema3vvi/RU/24atx2i44u2BZ6F2JpVf9Z+lfPoCURARtIAk6b4YUgPGZUWkk7xEbaGXftbF13Nk2fO1RRz5yNgLEVHIM0TBj07deqppCupbAM606kvSpf9ilLfiIgv0M2JP3u6Fmq+kM5XArMuc3QTd4sWtKNQC4lEL+gR1gEV7OgLzEUUjDi4/2pFrzzCJZGfkRyIhDROE0lCb2CFNzIqk/FcxZds+ZNMO1eMKg1QChde7wcHo9tY1wj8WJXhntAqK7rHuKl+0/EkLF1GbxbsvsetvNDz4D6k7jlrns6KJLwX4yms/+IQDHsVXlu8vDfMZ7AT9C3tf+jR0ZRftUO7VrlONf03h9ANOW53xJAHG5AMOy1HXjWS8eLOKbKvWuhlfajTnYZinPCreE/VKUGLw+ltmd6aEAbpD2xmpFz8AhlqYzMkNZwunK0lpF0uM9crVmG520K4jr3hLuCVcPWniknT9Umy/XU1X1h4X5D+b2UavBwXxWHqAsYzA/xJb3rz2Orl/RufBz+DmOI1o6y7eN9dtNiEwF+NApYv1Tw=
-        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTYzNzE3MjQ1OTE0NSwKICAicHJvZmlsZUlkIiA6ICJiZjQ2NmIwMmQzZWE0YzFmYjg3MGQzZmM0ZjQ3ZTNhMiIsCiAgInByb2ZpbGVOYW1lIiA6ICJET0dDUkFDSyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8zOWQ4NDcxY2VlYjdjZDQ0ODZmNjY5MmRmY2YyNGM3ZDhmNzBkOGEyOTlkYWU3ZTk2MTg1ODFkMjljZWYxNWRiIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=
-        updateSkins: false
-        skinName: dogcrack
-      owner:
-        uuid: f0e7f028-4955-4dc8-8e40-d334ef0bd19a
-      spawned: true
-      scoreboardtrait: {}
-      inventory: {}
-      location:
-        bodyYaw: 301.28683
-        world: thebridge_world
-        x: '187.2949'
-        y: '117.0'
-        z: '-37.5222'
-        yaw: '301.2868'
-        pitch: '5.5445'
-      sneak:
-        sneaking: false
       type: PLAYER
+      owner:
+        uuid: 5d57dd43-a339-413f-b4d0-9c0ada82691b
+      location:
+        bodyYaw: -102.9608
+        world: thebridge_world
+        x: 182.5
+        y: 117.0
+        z: -29.5
+        yaw: -102.9608
+        pitch: 6.2402
+      skintrait:
+        signature: bXX09S39Qxkg8nDK6kjX4SSqkMkAahRuGBiO/qCDhU0/7QIRucsCn7PHqXSt2m5VsS10gFki1iGWPGcyIBb35uMN4IY5zCcAC+O/mbFrJF9vtd+aar7fk2vyciqLUqXq/WQlBpouRLua9Br4AweDQi+uZwp/rhG9eYsVcVh0UFMYbYqopj5u8/DgRTSkIaTv3G2dvDRWCEiqw1lezEHeQaeeK3LjhWxmjWJV40DnK5nKNopx1Zp9XOavHc6oC+jANVIT3YXAUFybmo3fmfBeHGzj0WONwQ0duiRV4eHo2fSIuFY/si/OF1lsVCzTI4EmD5GVIbGHLjcbzHr840yNcdAxV6DeN3AhVaTh0SJk5a3p0dn1Cnpv3HRWOmp/gHxrFn35IrUdVtGBrhgMHjgaedEWt2sbtfaSLIcBQMc6SLkMOkhwubxCKgoW9PFwL4IMU45mqLlouS2Fk4m74vA2K1D44i2Pj5/51sdfiPAmo4prhSFrjIciuU7VAmimvVMLFaQll7c/MaK52do98t7eIceua0MxxwWpkTdXJcdvirpcaaJ2V1PlHt73nJcX+psdaBuv2VS+yYO7WUi33FLYC0V9y4Bcpu09p32JEotwvwbKButgZg8hgDtwdmNxYQ2QuRfsTzFnftyvaJyPTf19AWQisbBcyDmZ1g5jSLl14ZU=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTcxMzM1NzQ0MTU0MywKICAicHJvZmlsZUlkIiA6ICJmY2ZhYTg0MzA0YjE0NDUxOThkNWYxNzQ3ZjI0Y2Q5MCIsCiAgInByb2ZpbGVOYW1lIiA6ICJMYXJzVGhlV29sZiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9kNWQxNzYxYjViYTVhMTQ1Y2RhNjY2ZDAxY2ZkMzNjMDZlY2QxMjAzZDAyOGE5OWMwZDRhYTg3YzM4YjYyNWRhIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=
+        skinName: 0d11d9d6-30d8-493a-9620-7788f227dd3d
+      scoreboardtrait:
+        tags:
+          '0': CITIZENS_NPC
+      spawned: true
       commandtrait:
-        cost: -1.0
-        executionMode: LINEAR
-        experienceCost: -1.0
+        commands:
+          '0':
+            command: tb join Winter
+            hand: RIGHT
+            player: true
+            npc: false
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            delay: 0
+            cost: -1.0
+            experienceCost: -1
+      lookclose:
+        range: 10.0
+        randomPitchRange:
+          '0': 0.0
+          '1': 0.0
+        randomYawRange:
+          '0': 0.0
+          '1': 360.0
+    traitnames: owner,scoreboardtrait,spawned,rotationtrait,commandtrait,skintrait,lookclose,location,type,inventory
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '4':
+    metadata:
+      cached-skin-uuid: 3a66b3b7-5765-4b99-9ad2-cc8794a43777
+      cached-skin-uuid-name: 684f8afe-ecb7-4b4f-90c3-acf16072f966
+      nameplate-visible: 'false'
+    name: Forest
+    uuid: e9a8145a-b41e-4ddc-b723-a8be9dec76a9
+    traits:
+      type: PLAYER
+      owner:
+        uuid: 5d57dd43-a339-413f-b4d0-9c0ada82691b
+      location:
+        bodyYaw: -60.26186
+        world: thebridge_world
+        x: 184.5
+        y: 117.0
+        z: -35.5
+        yaw: -60.2619
+        pitch: 7.1598
+      skintrait:
+        signature: O4tauPtSscIYvUeOrMFG41vOeIQYw/W6bsWploCQz/w4KBF60jxgj7xZ+tAvAw6DharPNSYta1SQWkceBtxOCmyo+atF9WHXtgAts1u5j4vhKw86C2P1aHqSsBDK6LuThhJXcbchO2pBOdWpavAKx/Kix2foQqQLb9QYq7lAnmkM6D5eu1CHRxGg3wNTvR/+fTLTL1JPmRBfXHv85lJMBddABfymvS52KoIUyKis/2ul8rIU9BZlIZwPt/SXgCMz7ngxGmqdRgVnFnAdQ+B2P1RAz1DwTmToJJibqTVg55AeXeArueZXz1pjJyJ53sIrn/xJzL/90dfYoHlwnXDHG6OmbJBClG6UtK301Q4IKNnYwoJOSMWBJARxO6zVbL4X4QGsCIu9sFb35bA/ZTW70pQeWLHt8y7HPrvxJdUQJsKGXK8YnYcSGU7on+PaTe4OdP2cojRhKnY5RTcSQJWho03o2Est351PdfveR8mZw9wnSPDpRgS9flTUKmaCEQLP8LctDjAhB0MqnfX/pQvNgtMw3Sy10cBG05Os6EozVKLZN2AoBIJ7/61L04SkvN+jkALUTTs6v3zI8IDKwkwUph6F/8Ks5tzPvctErjKlQ5CGMjLRdaVbJPzUBLY3xN1oZSiYky7M2sTMIk40W0s6KGi6s+fFPcsURo4KWX9ruWI=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc0OTU4ODExOTk2MiwKICAicHJvZmlsZUlkIiA6ICI3YTVkYmRlNDk0NWU0YTE4Yjg2OWY1MGY1NTJjNjlkYiIsCiAgInByb2ZpbGVOYW1lIiA6ICJCdWtraXRBUEkiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjBhNmZjOGFkYzQ3N2RiY2RiNDYxZDExZjQ0YmMxMDNjNmQwNGI2MDlkOTYyZWE0MTEyMTBmZTdhMDE1NGViNCIKICAgIH0KICB9Cn0=
+        skinName: 684f8afe-ecb7-4b4f-90c3-acf16072f966
+      scoreboardtrait:
+        tags:
+          '0': CITIZENS_NPC
+      spawned: true
+      commandtrait:
+        commands:
+          '1':
+            command: tb join Forest
+            hand: RIGHT
+            player: true
+            npc: false
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            delay: 0
+            cost: -1.0
+            experienceCost: -1
+      lookclose:
+        range: 10.0
+        randomPitchRange:
+          '0': 0.0
+          '1': 0.0
+        randomYawRange:
+          '0': 0.0
+          '1': 360.0
+    traitnames: owner,scoreboardtrait,spawned,rotationtrait,commandtrait,skintrait,lookclose,location,type,inventory
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '1':
+    metadata:
+      cached-skin-uuid: 2251126a-5b08-4b55-9ef8-b273e161fe83
+      cached-skin-uuid-name: 010bac3b-0748-4453-9032-30a67431ee1f
+      nameplate-visible: 'false'
+    name: Temple
+    uuid: 22e69f3e-dcb7-46b1-ba53-d6ea330aa765
+    traits:
+      type: PLAYER
+      owner:
+        uuid: 5d57dd43-a339-413f-b4d0-9c0ada82691b
+      location:
+        bodyYaw: -126.15721
+        world: thebridge_world
+        x: 184.5
+        y: 117.0
+        z: -26.5
+        yaw: -126.1572
+        pitch: 6.6623
+      skintrait:
+        signature: h3nfDqSU4Sde+wZIMBo6XxjaVLd6cqVsyA60vz4iVwl2Jzl9JZUgTKi3pG++7kvJgeqQHNueYsRDdfXvfMp328et4z0QcX6NwmnYFMiJDvGWw0h/fcOdZljEeAF6j0KxNOxvasRGEYWYW6UFXbThyQeK1bOBgFx271AV/yNrt80yXd8LJPdcJR5qGQ+iCRit4dK0hFxahE5GiL4R0Vo8TwavLs95jbFAqGri2XniK2lTVGkGVtoXNYqUtwdxu38NmDRgPS5TA9RlpyJiJj+UR1ppNWPOWO2V2ffNBdg7YVpBG7GsXxpbYmrBTy1yV0jroQSoR1SATaCHGWUIpx+xLfiQ6mcNNKmeV6hrMRQKbSjcGDf6HhMD2yi5KusnhwOukYn5czjtD2H4d+8mKXbmvXZej4hX6pC2BXYoCluxCYV5bioPiUpxuNYdO9CHVddD+riPtNO3fWprDeuqKJrdrdW1AfEqTva3tU7cTfAAY1xrGrxMYur4t6nmnaDJ737XjuC3T3wz9iVITQVhv89BSaC8sXq/mbLg7Tkv3ZrXquXtqAYo5A3Qar8iLMmA46FSV0uKAc/Cf6y284HwUJ6q8XMVdMOC0XEr6UVrFfYKhVAXBEm8ze8IXqlgWO+flGF2fmcraUyzHImhbxiMudrh9ytQGvMRTFThH15rhllPqBA=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTcwNzUyMzcxNjgwOSwKICAicHJvZmlsZUlkIiA6ICIxZDIyYmUxYmQ2YTM0NWQ0OTI0Nzc4YmM4YWFlMjYzMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJNQVJTX0hYIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzk5OWMxNTliYjljODM5ZTE2NzY2YTM1M2E0MTE1NjUzNzc1NDMzZDA4ODg1ZWU2NjIzYjcxY2MwYTkxMTU5OGMiCiAgICB9CiAgfQp9
+        skinName: 010bac3b-0748-4453-9032-30a67431ee1f
+      scoreboardtrait:
+        tags:
+          '0': CITIZENS_NPC
+      spawned: true
+      commandtrait:
+        commands:
+          '1':
+            command: tb join Temple
+            hand: RIGHT
+            player: true
+            npc: false
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            delay: 0
+            cost: -1.0
+            experienceCost: -1
+      lookclose:
+        range: 10.0
+        randomPitchRange:
+          '0': 0.0
+          '1': 0.0
+        randomYawRange:
+          '0': 0.0
+          '1': 360.0
+    traitnames: owner,scoreboardtrait,spawned,rotationtrait,commandtrait,skintrait,lookclose,location,type,inventory
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '3':
+    metadata:
+      cached-skin-uuid: 423c5a8c-6aa6-4add-b112-bc9bfb1cd965
+      cached-skin-uuid-name: 4d3fb33c-8f8b-47ff-8ecc-6dd9ba31cb0f
+      nameplate-visible: 'false'
+    name: Pirate
+    uuid: 86046b22-5d82-4d0e-9508-2149b69c89d3
+    traits:
+      type: PLAYER
+      owner:
+        uuid: 5d57dd43-a339-413f-b4d0-9c0ada82691b
+      location:
+        bodyYaw: -83.92298
+        world: thebridge_world
+        x: 182.5
+        y: 117.0
+        z: -32.5
+        yaw: -83.923
+        pitch: 6.3663
+      skintrait:
+        signature: nzzNS1jzIOELLsiG04Z7cEeimZHAj8S6N4HM1OB0cw0QkfDtxI9FximfEX3cyvcjqSpR8qG4euf86W+mPqTemot4RidlwUbsLpNBD14mjONO+9KOWKdgFndk2KnqkD92+wZLyHs2636RGVBmIofdl17r04tBI8tSIXOM1swJLQzNO3h6urIu2OBBnjRemnMbyM3f5Mi8I/zbXvPNT6vinRDjhefOzMlaS+UKtoWyqxlZ9bkmED66dFJkn+Nae9n1qlkS6kgKesL4/w/89rlbEasYWk24Ti90zH8lPk9BW5bfkfM6fO2c98MHjIc52VggyXZzwDI6aGQz2SkRum+tZ32XeGiERvp13hg9thMHal9l1J7WeNwL7k9UxD6HtzDF62/17KkCuNoZd9A6IuK2eOEZSNqfJc7Gp5JPKrV8ZyCG6wz9zS3CIcXs7Mhw1dLWeSH9SRwAM5FIqq8fhASk23hnnXpyvrTnuVQkcF23Qt8pE/BgMzs7KvRrn0TrNXZdwDVEwR7Dog/yUasyj3Hk/ROLGlKJwB1nMNw23bu/7bbLP/cmqEbVu6cmy1w5BxPJ/G9fO6hYj65fGI3HfbUQl1ROHBE/BIvc+ZmcY0oNxurGIG+LjrGxWe4VZ1qJlBdeyQIXhWHpX3G6m3YD18aW+gu2RcD9lUOARkH2H86K3Rw=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc0OTU4ODIwMzU2OCwKICAicHJvZmlsZUlkIiA6ICJlOThhZTBlMTI5MDg0ZDA5OTk0MTg4N2Q2YTk0ZTI2NCIsCiAgInByb2ZpbGVOYW1lIiA6ICJTZXh5SGF1c2VNYXN0ZXIiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGVlMjkwNWQ5YzQyMjZiNzg5YzA3YTk5YWQ3YjMzZjRlZTZiMGFmNDMyOTc2M2JhZjVkOGE2N2E1ODcxYmU2MSIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9
+        skinName: 4d3fb33c-8f8b-47ff-8ecc-6dd9ba31cb0f
+      scoreboardtrait:
+        tags:
+          '0': CITIZENS_NPC
+      spawned: true
+      commandtrait:
+        commands:
+          '0':
+            command: tb join Pirate
+            hand: RIGHT
+            player: true
+            npc: false
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            delay: 0
+            cost: -1.0
+            experienceCost: -1
+      lookclose:
+        range: 10.0
+        randomPitchRange:
+          '0': 0.0
+          '1': 0.0
+        randomYawRange:
+          '0': 0.0
+          '1': 360.0
+    traitnames: owner,scoreboardtrait,spawned,rotationtrait,commandtrait,skintrait,lookclose,location,type,inventory
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '5':
+    metadata:
+      cached-skin-uuid: 462b20d5-a4be-4a96-a478-587e5efd3942
+      cached-skin-uuid-name: a9460e53-a434-4a7c-9cb0-a206ee41e4ca
+      nameplate-visible: 'false'
+    name: Hall
+    uuid: d89059ea-55f0-4bbb-980d-7d4df687f790
+    traits:
+      type: PLAYER
+      owner:
+        uuid: 5d57dd43-a339-413f-b4d0-9c0ada82691b
+      location:
+        bodyYaw: -33.33162
+        world: thebridge_world
+        x: 187.5
+        y: 117.0
+        z: -37.5
+        yaw: -33.3316
+        pitch: 7.9948
+      skintrait:
+        signature: OxJEA/88/7Ew3le3j7fIzhPosu26LU21+YQjmyqfrT/z1XnTiEXwYRdLbdXgTI2zgtTQdPdja7vSt/0M0FvQRXAd4OQUyDUFhGUcnE+jpML2P63wFIILFURzShvoekl7SnjqczE2E4NlkEldfJjElhiOagzahZF6jewjGDqzDD1r2ccdHzHGTEaIAfEp2eTclTwgG/vTzyjrUlrx6PkpFp4cNd6egJUyI6I/rEcxJekT9BITWFePw1ZfCL8mn93ILPKngnPJ1Zc/yCBJ89tRcENJcdH8j60x/FiIPoGVjxVr7zPTOF2tcF/HCpd3BavqX8qGNj/wxJ1Tf7BHqtCVV692JSlqAXzGM+Du2kLFyQbmZl9SA+LCy0Q3HzIpCFVVYsDtTjuFcvNweiprvRJLcfi/GsJA4VyzwzEX++UuAFXLWutWGRspVT4ThTePC72CG0XMbZXbwO2Ud6dGowg0WKWvwVrYKwU0iZg59wAIfk3BuHrb84GKIdCvSBFoYxiy/fyGjuex5O6GVvXxpIxLYrDRlQ5f/Jr0GmOPYm2sKV0s3GZqccDx86SXwAwWdxCYtQfJ6hqWgaUMzj+Z2Aww2YCpllbeVWg65gc4v02BPeJGtgNK6a5rPIoBCxRfPx4vj8oKujXzO4J2Ihd3n8zGV0jR65sTn371OixwL/plj6A=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTczNDg2NzkwMDYyMCwKICAicHJvZmlsZUlkIiA6ICI2ZjhlYWI1MTVmNTc0MmRhOWYxZDYzMzY1ODAxMDU4YyIsCiAgInByb2ZpbGVOYW1lIiA6ICJDaW5kZXJGb3hfMjAwNiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jNzFjMTRmZjExZTk2ZDA2OGNhYTI4MTNlYTY5NGUwMDkzM2Q0ZmZlZDNhYjZhYzYxNDI4NDc5OWZlZWQ2OTRjIgogICAgfQogIH0KfQ==
+        skinName: a9460e53-a434-4a7c-9cb0-a206ee41e4ca
+      scoreboardtrait:
+        tags:
+          '0': CITIZENS_NPC
+      spawned: true
+      commandtrait:
         commands:
           '0':
             command: tb join Hall
             hand: RIGHT
             player: true
+            npc: false
             op: false
             cooldown: 0
             globalcooldown: 0
             n: -1
             delay: 0
-    traitnames: sneak,type,skintrait,commandtrait,spawned,owner,mounttrait,location,inventory,scoreboardtrait,equipment
-    navigator:
-      speedmodifier: '1.0'
-      avoidwater: false
-      usedefaultstuckaction: true
-  '9':
-    metadata:
-      cached-skin-uuid-name: robert_beckley
-      cached-skin-uuid: c0a68af6-e4ee-4b2b-b6bd-4287d97f0755
-    name: §b§lCOSMETICS
-    uuid: f505ed31-7ca5-4495-a4d2-9ec6070e8df9
-    traits:
-      owner:
-        uuid: f0e7f028-4955-4dc8-8e40-d334ef0bd19a
-      scoreboardtrait: {}
-      skintrait:
-        fetchDefaultSkin: true
-        signature: xvzqJqAOlYk6t2rtXH7wnvLLduSnCsAF3ftS9Zklgaf50h+1Oy92S+npU+GbZkW2PDDyekTlC45Nk1dx0WjxlIG4YV2cwD05IbJ5003L2giuwtBu2KGY4/Ctrl1JI2DzkqW6U+9tV1ig+ws6wvq9D4qM8F7+pMK1Yd/WGvuGnbZFW7V1G2isDU1uyMGnqNlRlJRTe4OKpR1UN2G2uWBJIPRhR28RS2QwmmfG2zoaEVwhcoLK5uEINz1WHgdAN3quRzANVyjL69kMukdvliQti+YcHktDXYOlRurbukyI/zvjLSeJ37OVbyOPS5d3aB+ui2+Cy0hBcEnxGKmnfiyyVwKpwcC5VzbKezQ22Xz6P7P21356lZoKDlnqWRkr2FP6ZHNqz8TF8Raxi7ds0iIOtdolPwQLma0TJWpnjy1ZPAq6xiG/aQowwpoOquc9Uk0NOVrCMZsP5p28NExOXW8w2AQz9T+ccC0VKhBxim0AQeimLkYlgFJxp/wcLx/ISPgutlKg9yKq88bc30k95oB0lx8PBs5/B9lhKf9r/igbxCqWcFxnJe+y07/SYiH0Bxq6xfRR27GhwBltlUzjcqezP7dfs+bNb4ymOimtQFF6JK399p2cz+Mu92ZbYi02QeeIpmK2mSvUjAvcJtFkHzztfHeJdSpQvSPzJ3ZyN34w+Zw=
-        skinName: robert_beckley
-        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTYzNzE3NDE5OTU4NiwKICAicHJvZmlsZUlkIiA6ICJjMGE2OGFmNmU0ZWU0YjJiYjZiZDQyODdkOTdmMDc1NSIsCiAgInByb2ZpbGVOYW1lIiA6ICJyb2JlcnRfYmVja2xleSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9jOTFmY2NhYjM2MTRjYjZiOTI5NzlkMjVhOWYxNzM5M2ViMzA5YjcxNTQ4YzYxOGIzMzRiYjBkNjRmZjYzZTQxIgogICAgfQogIH0KfQ==
-        updateSkins: false
-      spawned: true
-      inventory: {}
-      sneak:
-        sneaking: false
+            cost: -1.0
+            experienceCost: -1
       lookclose:
-        range: '5.0'
-        disablewhilenavigating: true
-        enabled: false
-        enableRandomLook: false
-        randomLookDelay: 60
-        realisticlooking: false
+        range: 10.0
         randomPitchRange:
-          '0': -10.0
+          '0': 0.0
           '1': 0.0
         randomYawRange:
           '0': 0.0
           '1': 360.0
+    traitnames: owner,scoreboardtrait,spawned,rotationtrait,commandtrait,skintrait,lookclose,location,type,inventory
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '6':
+    metadata:
+      cached-skin-uuid: b4e6d297-cfba-469a-a423-4ffb8da70c39
+      cached-skin-uuid-name: apexhosting
+      nameplate-visible: 'false'
+    name: shop
+    uuid: d9b294f9-2b29-4f7c-9b40-e88b743fe81d
+    traits:
+      owner:
+        uuid: 5d57dd43-a339-413f-b4d0-9c0ada82691b
+      location:
+        bodyYaw: -31.736507
+        world: thebridge_world
+        x: 189.1122
+        y: 116.0
+        z: -39.3284
+        yaw: -31.7365
+        pitch: 0.0
+      type: PLAYER
+      scoreboardtrait:
+        tags:
+          '0': CITIZENS_NPC
+      spawned: true
+      skintrait:
+        signature: oY6Co4eThvC2Q/hInz9actqCKQ/utLYMWvOZ8tUu4AKGGNUyZlrvyFNU/evpD4sYwjowmfA5JdMT8QpCD7qznoVEzKa/x5l5rXx2dCrRY594lNowPOZ/OeHwoVq2RU2Dr9BGRbNevN6/8FoNrE1INsyvfAzI+KsUBZOU0eVBMeDQvkcx2pgIIANZTYi+MLnnOsK4s7UdGPVONZFApqasW1aYIUYAuVEmzL2ilF8mch2iPSFp8HBNcHM6TekmqE2VDl6Ktjn9fVR2HudLDnYs3gpO513ThZgabuzDWPIeEn6mLGOfaSIZ5qH9zy0BmSA2jkJ7PM0p+Kkt2KOHQpjOQ38oO7B+/cKQ0pDKIeX13FiVN2YSbvBqAzKYiwkZFu9l6XpSKWAOl2TVQnA7YjbRaUVYNDtoPId4K2LASy0GlukfP+gM8b197N4/gAiIy+FWquQ1SpDNMaO2gH6SqiPTH6YRk9CiBvHy6EnrIGO3D8FyBdH+5BCiRU8/iJuWM9l7hYtYWLtSyWC3wyRXd8UkMEttHhQtfrihf3wawmJrk48QGx15BFCQRWX60MAd58eaHMaX096g99TWnkYVf1+MKYD66ZIgMjc77V3EJyxAcm+2JBk89thTBs1g65s7Cv19M6s3BpzeV0UIhW4nO6cnFYs8bMScS8P0V3GqEb4U6IE=
+        skinName: ApexHosting
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc0OTU5MTcxNDIyMiwKICAicHJvZmlsZUlkIiA6ICJiNGU2ZDI5N2NmYmE0NjlhYTQyMzRmZmI4ZGE3MGMzOSIsCiAgInByb2ZpbGVOYW1lIiA6ICJBcGV4SG9zdGluZyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9iZmQyMzE5MDNmODMxOTFhYzY1YjNjZjg3MTljYmU0NjNkZTUyZDcwMzk5ZTMxODJlY2I2YjMxNTY5MmI1ZWRiIgogICAgfQogIH0KfQ==
       commandtrait:
-        cost: -1.0
-        executionMode: LINEAR
-        experienceCost: -1.0
+        commands:
+          '0':
+            command: shop menu crates
+            hand: RIGHT
+            player: true
+            npc: false
+            op: false
+            cooldown: 0
+            globalcooldown: 0
+            n: -1
+            delay: 0
+            cost: -1.0
+            experienceCost: -1
+      lookclose:
+        range: 10.0
+        randomPitchRange:
+          '0': 0.0
+          '1': 0.0
+        randomYawRange:
+          '0': 0.0
+          '1': 360.0
+    traitnames: owner,scoreboardtrait,spawned,rotationtrait,commandtrait,skintrait,lookclose,location,type,inventory
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '7':
+    metadata:
+      cached-skin-uuid: 5d57dd43-a339-413f-b4d0-9c0ada82691b
+      cached-skin-uuid-name: sora_canstavia
+      nameplate-visible: 'false'
+    name: cosmetics
+    uuid: fb83a1e2-8f7d-4fa0-aa23-cac51e828310
+    traits:
+      type: PLAYER
+      owner:
+        uuid: 5d57dd43-a339-413f-b4d0-9c0ada82691b
+      scoreboardtrait:
+        tags:
+          '0': CITIZENS_NPC
+      location:
+        bodyYaw: -41.10738
+        world: thebridge_world
+        x: 190.5284
+        y: 116.0
+        z: -40.461
+        yaw: -41.1074
+        pitch: 0.0
+      skintrait:
+        signature: NmgbOzaluMBp+ns/dThDON34yXqU+1U/cj3vBNxZqhsYdIkIF018gCsouJCG8KqMMf+M72podBo5I1KyxzH1CSHlxOraA010AldB5pTSRQ9cYra385cCs0yM5FeRnXDZ4c68sH937erUX0A32CskXZGZ/2f/gwCmFCVR5louLUX84MiViurDYTNxT/JPLIBdDjyLmbktIal7IPiUBYrn/ZiJz/vekhyKyp4p/5vBR2PaZF/Ly7E1PM3LuIZEjQzlA5XNBZwJdPO+X/JnKt2x5Xd0zEQUCCJY0HEpD8FoSJ0KWjoCXZ8RorybitFLf8MaYxbU4aUxGKG7MsT1EeU31WpZKIcaPZmBOHqetnQhROOa8cTzk1Lto2OJqf5P4RofaLgPiybJIbvDQIVwA4tJz5Y5pDj1miMQd7/PmO2gdi3a8daC0bBK3XIX8ZK6RRjVcShKOY3HD3+CJtcMSuUeqYISp4OGIWvnTl9KTWNOXMaYawcwYyAa8NV72BBH6BX+u83mVKUYOEYU7sbHrv37ZjTSnY7k5BSCz/p0S4C+SB4kknbSVlSlHU1jmaPmTQY2RpMepxpa/AY7LuQqnC6qUoUOSR02mvKhBFky63pURgMnUWmQ/Lg5nToI0G6ht2FZ0C3RPvYhNLa6NP2vNQX2rFfeIy7GhhiNvwS4kY5MfmA=
+        skinName: Sora_Canstavia
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc1MDE5MTUwMTYwMSwKICAicHJvZmlsZUlkIiA6ICI1ZDU3ZGQ0M2EzMzk0MTNmYjRkMDljMGFkYTgyNjkxYiIsCiAgInByb2ZpbGVOYW1lIiA6ICJTb3JhX0NhbnN0YXZpYSIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9kZGE2ODZmNjkxNTFmZTI5MWRiZDVmMzEyODAyODVlM2UwNzFiYmI5MGE2MDJkYmViNGY5Yjg0ODVkY2ZhYWEyIgogICAgfQogIH0KfQ==
+      spawned: true
+      commandtrait:
         commands:
           '0':
             command: gmenu main
             hand: RIGHT
             player: true
+            npc: false
             op: false
             cooldown: 0
             globalcooldown: 0
             n: -1
             delay: 0
-      type: PLAYER
-      location:
-        bodyYaw: -37.856487
-        world: thebridge_world
-        x: '189.2926'
-        y: '116.0'
-        z: '-40.8176'
-        yaw: '-37.8565'
-        pitch: '0.0'
-    traitnames: sneak,type,spawned,commandtrait,skintrait,owner,mounttrait,location,inventory,scoreboardtrait,equipment,lookclose
+            cost: -1.0
+            experienceCost: -1
+      lookclose:
+        range: 10.0
+        randomPitchRange:
+          '0': 0.0
+          '1': 0.0
+        randomYawRange:
+          '0': 0.0
+          '1': 360.0
+    traitnames: owner,scoreboardtrait,spawned,rotationtrait,commandtrait,skintrait,lookclose,location,type,inventory
     navigator:
-      speedmodifier: '1.0'
+      speedmodifier: 1.0
       avoidwater: false
-      usedefaultstuckaction: true
+      usedefaultstuckaction: false
   '8':
     metadata:
-      cached-skin-uuid-name: allandev
       cached-skin-uuid: bdc83502-6d75-4c26-a633-729e9ed81aee
-    name: §8§lTAGS
-    uuid: fe523c73-d622-4990-9f85-faeeb8eaba62
+      cached-skin-uuid-name: allandev
+      nameplate-visible: 'false'
+    name: tags
+    uuid: cf6cf338-749d-4de9-a6ad-b7be58b83ec2
     traits:
-      owner:
-        uuid: f0e7f028-4955-4dc8-8e40-d334ef0bd19a
-      scoreboardtrait: {}
       skintrait:
-        fetchDefaultSkin: true
-        signature: jmhtOj7VhwfElNKbrYkDw0IqC3pDdA3zPLfamHBO5HKSb/OWKccSbus4ofHqH3XgixDMD13tPLvxh0pRx6Iq20YoPxL6ymIOPcx8xZ/2rHMiOcwizs0xAXBZjJUj429o2WVla97oM/MaiUnThJa/QMmdTMS7H+37a5xQm6Hs3rQWJGdYM3wkUeI7Shgz1r+SdhB7/xXhraxVg+dAMLltNGBgBuGKIEngVkNBUifcRS75RvDVeU9wVDc1KLzlIrylePKWa7IHlsRdkaTnCQWDHR+Mqqdca4pAVVm9tzdUy/B7IC/cFy1aTM7ikFcXtDoR/yPv4UlkpH8jUqU+UExu+mUuUzxA+zn1k2USB+kvtR0Jic/rh6Ya7GFR2oVpBAeVwMr10NYrXmOmUsDH/oXpIPyXHHfy5Ka6EGINsxeR7xF7ch/Qne1cPybet19iS/9cnDWvOWUi5DR9Dab+np/8xJn+LjNVMMLNZcDTMHkUd33sylXbKGYRsbdUM6T7vu53upGGjIpr8fVGjsqrXxvnsZ51QLul2XRuKPUNd0YmuHhIS7DvO7wnYVnRHY/6Hj85j7dteKftIMewQ/IjvW2Knf4h5cmvy3uG5/Cf+KaBjtulXKXTeWkqJfhPcOTjoTbGxbDWfvhwwJTUwiBrpihc2yZMpW8fBz85bYEn/nW0A1w=
-        skinName: allandev
-        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTYzNzE3NDEyNDU3OSwKICAicHJvZmlsZUlkIiA6ICJiZGM4MzUwMjZkNzU0YzI2YTYzMzcyOWU5ZWQ4MWFlZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJBbGxhbkRldiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS84NmUzOTVkZDcxMzljYWZhNWZlMmZjMTQ1MmZkZGU2MDYxM2IzMGZkYzhhZmNhOGMxYjcxYTZiNDkwZTc1N2UwIgogICAgfQogIH0KfQ==
-        updateSkins: false
-      spawned: true
-      inventory: {}
-      sneak:
-        sneaking: false
+        signature: vnRuGXHbpNqKJdT2sTUO/Csv59TntudO3nVbDRZ/b0T7hMw9YvMV9Xzaevic6Gsb6qjphccuf6e+A4zeC1hKoV/68Q7Jl6gxNwaNQ5zxWe3qlmJtPVYtlboKEtuNAhItMSFCyYJ+J86HhsS2QW/OfNY7m6F9UOfU/mwPMAXJfgDDI9qkmDpNtSdyj76qOa4caD2K3JIp8aWfQMXNwhDFN3D0596lr5HttFmKkXZv8Alm+YjJa2mgnNiy+uwrsKYtee57c5SgryPsF27F2sesEMDRFZp7KU0VHgFfydBH0t0xuc7FAXnq5VZwR0nIodoc/QdcKzPHuZO2SpA56YJVX/dgORzT8fINRmbGSen388crOwsMrbgzT8TvQQAEXkRsh4dnH9Hwrk9z156vHrNbn3hqyPEUj1TLpxBdSJ1KW211d02S9y+o7jG5eJAacVcMNmrLA/DE32Boe+AxguNx90K8bR3mrfYYkRcueUyHYKNHzGiJLSmBfkVcbfUgoN7aMvSIj+rn1JnXHUFAlmVUincdSEBVsViuryurCo5kPmWeho9BV7jYFFd2ccHgqe3wdWkAPkO+th/L+8C8EE3fAsoNJ/6yk1CTuLVUeSk6uTLQfwNbLzC3PFOIZ7jGvl6OunWI2M5KSgqsEi3xPX3om2CFy1iisEthz0aIzUcSI6E=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc1MDgwMDk0ODA4MiwKICAicHJvZmlsZUlkIiA6ICJiZGM4MzUwMjZkNzU0YzI2YTYzMzcyOWU5ZWQ4MWFlZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJBbGxhbkRldiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS84NmUzOTVkZDcxMzljYWZhNWZlMmZjMTQ1MmZkZGU2MDYxM2IzMGZkYzhhZmNhOGMxYjcxYTZiNDkwZTc1N2UwIgogICAgfQogIH0KfQ==
+        skinName: AllanDev
+      location:
+        bodyYaw: -0.9833374
+        world: thebridge_world
+        x: 199.2918
+        y: 116.0
+        z: -41.7761
+        yaw: -0.9833
+        pitch: 0.0
       commandtrait:
-        cost: -1.0
-        executionMode: LINEAR
-        experienceCost: -1.0
         commands:
           '0':
             command: tags
             hand: RIGHT
             player: true
+            npc: false
             op: false
             cooldown: 0
             globalcooldown: 0
             n: -1
             delay: 0
-      type: PLAYER
-      location:
-        bodyYaw: 7.749878
-        world: thebridge_world
-        x: '198.5738'
-        y: '116.0'
-        z: '-41.3268'
-        yaw: '7.7499'
-        pitch: '9.004'
-    traitnames: sneak,type,commandtrait,skintrait,spawned,owner,mounttrait,location,inventory,scoreboardtrait,equipment
-    navigator:
-      speedmodifier: '1.0'
-      avoidwater: false
-      usedefaultstuckaction: true
-  '12':
-    metadata:
-      cached-skin-uuid-name: 90kpro
-      cached-skin-uuid: c3ebacfa-68ff-4673-88f7-3c3173fc5b90
-    name: §a§lSHOP
-    uuid: 18b75482-3ce1-4a57-9819-b94fafe024f2
-    traits:
-      location:
-        bodyYaw: 314.95074
-        world: thebridge_world
-        x: '188.6069'
-        y: '116.0'
-        z: '-38.937'
-        yaw: '314.9507'
-        pitch: '2.5504'
-      inventory: {}
-      owner:
-        uuid: f0e7f028-4955-4dc8-8e40-d334ef0bd19a
-      type: PLAYER
-      sneak:
-        sneaking: false
-      scoreboardtrait: {}
+            cost: -1.0
+            experienceCost: -1
+      scoreboardtrait:
+        tags:
+          '0': CITIZENS_NPC
       spawned: true
+      type: PLAYER
+      owner:
+        uuid: 5d57dd43-a339-413f-b4d0-9c0ada82691b
       lookclose:
-        range: '5.0'
-        disablewhilenavigating: true
-        enabled: false
-        enableRandomLook: false
-        randomLookDelay: 60
-        realisticlooking: false
+        range: 10.0
         randomPitchRange:
-          '0': -10.0
+          '0': 0.0
           '1': 0.0
         randomYawRange:
           '0': 0.0
           '1': 360.0
-      skintrait:
-        fetchDefaultSkin: true
-        signature: W+6oc1erD7AV5NmhiHVpeGGvU79N35LxNAhs9l0L/DX1uccK1oIsBNbFPSgFMU9gzJDzstXFxDnJ3ev0idRmcTqONooiG3TLEPSoIyX951D5ZBmKgPGunbemeESLh8MZdry/aQLymlEFuPrOa6yJTlQMofc9O+t4VG1De4saSo11Tfh2yyNDepJLPGj/WczZLjdVRty+LXY5ExE/wcJKCpiNV04sZErrirh1qzun0fwCuBxCkMoNJK61SLiJvzcs6CEpmxHIr8zqdnDgB/tzKAj4HDbXnHXcQUr+brj6ZbpZuYfwAAVNZMCg9A2baFV+e4pcIGMKboUNl7TKPjqHfMgF1tjGIvZsIb1NZc7/HiZdzsHfiPirM5kvRkqrx3aYPdsV2w2w0KBXIsrkwhIJoT8UXObUk42zczzEAd3BdVagZjYMQDF8S9sIKccQst19fwbB/0Fw/yKvfU1C3g1OIo6+vksE8VAq2VeyYt3CnyELjvztHQYkg+sDcmVd2X62qzUjYBEyNoJcH/ebMpRcPn+8aKyb70zJiJNDpuXvltq8Wo9KbJstx7oW3huS6J4yZdYIK50NvrrBSlidVBoZmYB8EIwNZtP25Aljc0rnktUu3CyMs/niABKcFyueEzwVwPxuvypsiW+qAHEJRz2YZXhQZ0D0ABsIdbM15iPXSIc=
-        skinName: 90kpro
-        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTY0MDgwMTc5ODIwMywKICAicHJvZmlsZUlkIiA6ICJjM2ViYWNmYTY4ZmY0NjczODhmNzNjMzE3M2ZjNWI5MCIsCiAgInByb2ZpbGVOYW1lIiA6ICI5MGtQcm8iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTQwMWQxZWEyNjMwYmEwNjI3N2RhNDNjNzY3YWFiNDE0MWFjNzYxM2FmYjRhZmNlZDE5ZDUzMzJhZmU5ZmFkMyIKICAgIH0sCiAgICAiQ0FQRSIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjM0MGMwZTAzZGQyNGExMWIxNWE4YjMzYzJhN2U5ZTMyYWJiMjA1MWIyNDgxZDBiYTdkZWZkNjM1Y2E3YTkzMyIKICAgIH0KICB9Cn0=
-        updateSkins: false
-      commandtrait:
-        cost: -1.0
-        executionMode: LINEAR
-        experienceCost: -1.0
-        commands:
-          '0':
-            command: crateshop
-            hand: RIGHT
-            player: true
-            op: false
-            cooldown: 0
-            globalcooldown: 0
-            n: -1
-            delay: 0
-    traitnames: sneak,type,skintrait,commandtrait,spawned,owner,mounttrait,location,inventory,scoreboardtrait,equipment,lookclose
+    traitnames: scoreboardtrait,spawned,owner,rotationtrait,commandtrait,skintrait,lookclose,location,inventory,type
     navigator:
-      speedmodifier: '1.0'
+      speedmodifier: 1.0
       avoidwater: false
-      usedefaultstuckaction: true
+      usedefaultstuckaction: false

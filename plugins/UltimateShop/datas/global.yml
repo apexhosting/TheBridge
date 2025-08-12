@@ -1,0 +1,20 @@
+randomPlaceholder: {}
+useTimes:
+  crates:
+    A:
+      buyUseTimes: 42
+    B:
+      buyUseTimes: 4
+    C:
+      buyUseTimes: 2
+    D:
+      buyUseTimes: 2
+    E:
+      buyUseTimes: 2
+  kits:
+    C:
+      buyUseTimes: 2
+    B:
+      buyUseTimes: 2
+    D:
+      buyUseTimes: 2

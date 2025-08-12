@@ -1,0 +1,14 @@
+location: thebridge_world:197.516:119.500:-43.604
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&8[&d&lPARTICLES &7&lCRATE&8]'
+    height: 0.3
+  - content: '&dRight click to open!'
+    height: 0.3
+  actions: {}
