@@ -1,9 +1,0 @@
-useTimes:
-  crates: {}
-  kits:
-    C:
-      buyUseTimes: 2
-    B:
-      buyUseTimes: 1
-    D:
-      buyUseTimes: 1
